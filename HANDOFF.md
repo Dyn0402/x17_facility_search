@@ -1,5 +1,38 @@
 # Handoff
 
+## n_TOF return: flash-proof MM readout — updated 2026-12-03 (dylan-MS-7C84)
+
+**Resume:** readout spitball recorded (`ntof/READOUT_FLASH.md`); next = is the chamber live µs after the flash?
+
+**Goal:** answer Pierfrancesco's idea of a new Micromegas readout board that survives the n_TOF gamma flash (DREAM
+does not), for a possible high-energy return to n_TOF.
+
+**Done:**
+- `ntof/READOUT_FLASH.md` §1–6: DREAM sees ~100–140 pC/channel from the flash (160–230× its 600 fC full scale) and
+  drains it at 9–90 nA, so it is dead 1.5–15 ms, as measured (0.5–25 ms, t ∝ Q^1.2). A new front end must drain
+  ~100 pC in ~1 µs (EAR2: 1–20 MeV neutrons arrive 0.3–1.5 µs after the flash). Verdict: no own ASIC; a board from
+  existing chips (VMM3a, SAMPA) or discrete parts (CSA with fast reset + ultrasound AFE ADCs + FPGA) is plausible.
+- `ntof/README.md`, and a row in the main README layout table.
+
+**In progress / where it stopped:**
+- Dylan started a better analysis of the n_TOF data in another session (2026-12-03), to answer §5.
+
+**Next steps:**
+1. From the other session: does the 50 Ω MM electrode signal on the 1 GS/s n_TOF digitisers (runs 224302, 224327)
+   show real hits µs after the flash? Record the answer in `READOUT_FLASH.md` §5.
+2. Measure the prompt flash charge per strip in the beam spot; it sets the real design target (§3).
+3. Then a short note for Pierfrancesco (offered, not written).
+
+**Gotchas / decisions:**
+- The 142 nC/pulse/chamber is integrated over the whole beam cycle, not only the prompt flash; the drain-time
+  argument assumes most of it is prompt (agreement with the dead time suggests so, not shown).
+- Cost/time figures in §4 are rough estimates, not quotes.
+
+**Key files & commands:**
+- `ntof/READOUT_FLASH.md` — the record
+- `~/PycharmProjects/nTof_x17/ntof_july_analysis/flash_charge/HANDOFF_FLASH_CHARGE_2026-08-09.md` — flash charge
+- `~/PycharmProjects/nTof_x17_DAQ/docs/flash_recovery_run57_HV_map_2026-07-20.md` — dead time vs resist HV
+
 
 
 ## Gas panel (slow_control) — updated 2026-11-27 (dylan-MS-7C84)
