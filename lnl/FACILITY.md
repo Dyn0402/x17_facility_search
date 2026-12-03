@@ -21,6 +21,12 @@ marked **(ask)** could not be found publicly and has to come from LNL.
 the second half of 2027. Plan: both arms on cosmics by 14 May, installation from 14 Jun, beam ~5–14 Jul (lnl_x17
 `slot1_feasibility/PLAN.md` §5).
 
+**2026-12-03: Pierfrancesco's review of the proposal → 9 beam days.** He asked for one more day for the energy
+calibration of the accelerator, so the request is 9 beam days (day 1 = calibration); the 5.9 beam days at 1.10 MeV and
+the reach are unchanged. Cosmic rays: one week in his laboratory before the beam time, no beam time. H₂⁺ at 0.883 MV is
+possible but at the CN's limit; a one-day test on the 15° line is planned. Open with him: 9 beam days or 7 weekdays + a
+weekend, and the "new optimized target" he mentioned. lnl_x17 `correspondence/2026-12-03_mastinu_proposal_review/`.
+
 **2026-11-27: a beam day is 18 h of CN beam.** The 8 beam days are 144 h of beam; the 106 h (5.9 beam days) at 1.10 MeV
 with the arms opposite give **2.8 × R(ATOMKI)** (3.6 × as at n_TOF, 4.8 × without the liquid; 260 beam days to 3σ).
 lnl_x17 `planning/two_arm_estimates.py`.

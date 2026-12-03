@@ -447,10 +447,14 @@ EXTRA['lnl_cn']['next'] = ('BEAM DAYS (27 Nov): 18 h of CN beam each; 2.8 x R(AT
 EXTRA['lnl_cn']['next'] = ('BEAM DAYS (26 Nov): the CN can run 24/24 incl. weekends (Pierfrancesco). Counted at 80 % operator efficiency (19.2 h of beam per beam day), '
                            'the 8 beam days give 5.9 beam days at 1.10 MeV: 2.75 x R(ATOMKI) with the built hemisphere and liquid cells (was 4.3 x for 8 working days of 8 h), '
                            '244 beam days to 3 sigma; ~1.3 x at 4 uA. ') + EXTRA['lnl_cn']['next']
-EXTRA['lnl_cn']['updated'] = '2026-11-27'
+# 2026-12-03: PF's proposal review.
+EXTRA['lnl_cn']['next'] = ('PF REVIEW (3 Dec): request now 9 beam days (+1 for the accelerator energy calibration); cosmics one week in his lab, no beam time; '
+                           'H2+ possible but at the CN limit (15 deg line test planned). Open: 9 beam days or 7 weekdays + a weekend; his new target. ') + EXTRA['lnl_cn']['next']
+EXTRA['lnl_cn']['updated'] = '2026-12-03'
 
 # A dated log for the page; newest first.
 LOG = [
+    ('2026-12-03', 'LNL slot 1: Pierfrancesco reviewed the proposal. The request is now 9 beam days, one for the energy calibration of the accelerator; the 5.9 beam days at 1.10 MeV and the reach are unchanged. Cosmic rays are measured for a week in his laboratory before the beam time, using no beam time. H2+ at 0.883 MV is possible but at the limit of the CN; a one-day test on the 15 deg line is planned (lnl_x17 correspondence/2026-12-03_mastinu_proposal_review/).', 'lnl_cn'),
     ('2026-11-27', 'LNL slot 1: a beam day is now simply 18 h of CN beam (Dylan; was 24 h at 80 % = 19.2 h). The 8 beam days are 144 h; 106 h (5.9 beam days) at 1.10 MeV with the arms opposite give 2.8 x R(ATOMKI) (3.6 / 4.8 x as at n_TOF / no liquid), 260 beam days to 3 sigma. The proposal body may take 5 pages (LNL submission page), so the figures are full width and the references a standard list.', 'lnl_cn'),
     ('2026-11-26', 'LNL slot 1: Pierfrancesco says the CN can run 24 hours a day, weekends included. The request is now 8 beam days (24 h at 80 % operator efficiency, 19.2 h of beam): 5.9 beam days at 1.10 MeV give 2.75 x R(ATOMKI) with the built Cu hemisphere (3.5 / 4.6 x as at n_TOF / no liquid), 244 beam days to 3 sigma. Also: spot below 5 mm FWHM, 70 L of liquid scintillator, a BaF2 or NaI(Tl) γ monitor (lnl_x17 correspondence/2026-11-26_mastinu_cn_answers.md).', 'lnl_cn'),
     ('2026-11-26', 'LNL slot 1: the external conversions of the ⁸Be γ rays in the built Cu hemisphere simulated at 100 times the statistics (run L19, 3e10 γ, 6,000 clean condor jobs). They rested on 2 MC events; now 352. Their opening-angle shape is signal-like, so the 46 h at 1.10 MeV give 4.3 x R(ATOMKI) (was 3.8 x). A Li film known only to ±50 % moves this between 6.9 x and 3.55 x; an uneven film that turns into LiOH can reach the 441 keV resonance (lnl_x17 sim2arm/EPC_L19.md, slot1_feasibility/LI_THICKNESS.md).', 'lnl_cn'),
