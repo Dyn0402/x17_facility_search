@@ -195,6 +195,25 @@ Offered trigger rate f = PAIR + SINGLE/P + 1 Hz clock, from each facility's Gean
 
 Six boards: five in use and one whose sections are spares. n_TOF showed that we need them (M2 D1, M3 link loss).
 
+### 3.4 A second PAIR on the SiPM walls alone, for LNL (2026-12-04, decided by Dylan)
+
+- **What.** PAIR-W = the wall OR of one arm AND the wall OR of another arm within ±20 ns, with no plastic required.
+  It is taken from M1 and needs one more N1081B section. The planned PAIR (two legs, each wall AND plastic) runs in
+  parallel, and the trigger word records which one fired. SINGLE keeps wall AND plastic.
+- **Why.** The small plastics cover a small part of the Micromegas cone. In the two-arm run only 0.8 % of the X17
+  pairs make two legs. A wall-only leg gives about 5 times more pairs with the 16 bars read today and 7 times more
+  with 20 bars (toy). For four arms Geant4 gives 11.8 % and 16.6 % (`trigger_scint/TRIGGER_OPTIONS.md` §0, item 4).
+- **Threshold.** One threshold at 0.35 to 0.40 MeV on the segment sum, instead of ½ MIP (0.30 MeV). The Compton edge
+  of the 478 keV line of ⁷Li(p,p′γ) is 0.311 MeV and the leptons leave 0.45 MeV or more in the 3 mm bars. No upper
+  threshold is needed.
+- **Rate (estimate).** At 1.10 MeV and 1 µA a wall counts 1 to 3 kHz from the 478 keV line at these thresholds. The
+  random PAIR-W rate is below 1 Hz for two arms and below a few Hz for four arms. This is why SINGLE cannot drop the
+  plastic.
+- **To check.** The light yield of a wall segment (pe/MeV) from the n_TOF cosmic peak; the free section in the
+  two-arm logic; bench test T1 with PAIR-W.
+- Details: `lnl_x17/fresh_look/FRESH_LOOK.md` §5.1 and §5.1.1, `lnl_x17/fresh_look/toy/wall_trigger.py`,
+  `lnl_x17/planning/plan.py` S10 and S11.
+
 ---
 
 ## 4. The DREAM interface
