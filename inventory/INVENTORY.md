@@ -32,7 +32,7 @@ What exists, who owns it, where it is and whether a run may take it. Edit `inven
 | `bars_spare` | EJ-212 spare bars 3 × 26 × 500 mm | 8 | INFN Torino | (ask) | good | lent on request | G. Gervino | TNE 00412/2025: 88 bought = 80 + 8 spares. |
 | `plast_small` | Plastic scintillators 20 × 30 × 2 cm | 8 | (ask) lender | (ask) | good | lent on request | Pierfrancesco | Two per arm at n_TOF. Available again for LNL (Pierfrancesco). |
 | `pmt_small` | PMTs for the small plastics | 8 | (ask) lender | back with the lender | good | returned, ask again | Pierfrancesco | Went back after n_TOF; must be found again. |
-| `ls` | Liquid scintillator cells 45 × 45 cm | 4 | (ask) | (ask) | unknown | ours to take | Pierfrancesco | Unusable at n_TOF from pile-up (γ-flash); untested at low rates. PF (20 Nov 2026): the liquid is there (~60 L, ask), the cans must be remade, PMTs are short. |
+| `ls` | Liquid scintillator cells 45 × 45 cm | 4 | (ask) | (ask) | unknown | ours to take | Pierfrancesco | JUNO liquid scintillator (LAB + PPO + bis-MSB, collected from Germany, n_TOF run report): 70 L (PF, 26 Nov 2026). The 4 n_TOF cells (CFRP cans, 40 µm Al liner, one 1.5" PMT through a funnel) gave ~1 pe/MeV, so a MIP was ~3 pe against a 16–18 mV threshold; cell C (PMT on top) likely had a bubble at the PMT (lnl_x17/liquid/LIQUID_PLAN.md §2, 4 Dec 2026). The cans are not to be reused; the liquid is: new acrylic bars, PMTs at both ends. Where the liquid is now, and how much sat in the cans: ask PF. |
 
 ## Trigger logic and cables
 

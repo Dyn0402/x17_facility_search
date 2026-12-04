@@ -86,7 +86,7 @@ ASSETS = [
     dict(id="pmt_small", name="PMTs for the small plastics", qty="8", cat="scint", owner="(ask) lender", where="back with the lender",
          cond="good", avail="returned", contact="Pierfrancesco", budget="plastics", note="Went back after n_TOF; must be found again."),
     dict(id="ls", name="Liquid scintillator cells 45 × 45 cm", qty="4", cat="scint", owner="(ask)", where="(ask)", cond="unknown",
-         avail="ours", contact="Pierfrancesco", budget="ls", note="Unusable at n_TOF from pile-up (γ-flash); untested at low rates. PF (20 Nov 2026): the liquid is there (~60 L, ask), the cans must be remade, PMTs are short."),
+         avail="ours", contact="Pierfrancesco", budget="ls", note="JUNO liquid scintillator (LAB + PPO + bis-MSB, collected from Germany, n_TOF run report): 70 L (PF, 26 Nov 2026). The 4 n_TOF cells (CFRP cans, 40 µm Al liner, one 1.5\" PMT through a funnel) gave ~1 pe/MeV, so a MIP was ~3 pe against a 16–18 mV threshold; cell C (PMT on top) likely had a bubble at the PMT (lnl_x17/liquid/LIQUID_PLAN.md §2, 4 Dec 2026). The cans are not to be reused; the liquid is: new acrylic bars, PMTs at both ends. Where the liquid is now, and how much sat in the cans: ask PF."),
     dict(id="adq14", name="n_TOF ADQ14 digitizers", qty="(n_TOF)", cat="daq", owner="CERN n_TOF", where="CERN n_TOF", cond="good",
          avail="stays", contact="n_TOF", budget="sipmdaq", note="Recorded the scintillators at n_TOF; they stay there."),
     # --- Trigger logic (all rented from CERN for n_TOF)
