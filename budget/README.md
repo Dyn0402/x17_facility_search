@@ -253,6 +253,10 @@ empty and private; Dylan can delete it.
 
 ## Comments backend (replaces editing the sheet, 2026-10-16)
 
+**Shared with the LNL two-arm test page (6 Dec 2026).** `lnl_x17/site/items_template.html` posts to the same Apps Script and the same
+"Comments" sheet, with `item_id` = `lnl:<id>` (`lnl:` for a general comment, `lnl:new` for a missing item). This page hides
+those rows (`loadComments` in `budget_template.html`), and the LNL page shows only them.
+
 The page has comment buttons: a general comment, a suggested missing item, and 💬 on every item. The commenter's name
 is remembered in their browser. Comments are visible to everyone with the link, on their item and in a Comments tab.
 They are stored by a Google Apps Script web app, `feedback_apps_script.gs`, bound to the v2 sheet, which appends one

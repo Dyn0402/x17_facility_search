@@ -123,7 +123,7 @@ ASSETS = [
     # --- Target
     dict(id="cu_hemi", name="Cu hemisphere target holder (beam-line end)", qty="1", cat="target", owner="INFN LNL", where="LNL",
          cond="good", avail="lend", contact="Pierfrancesco", budget="chamber",
-         note="Already built (Dylan, 19 Nov 2026); the 'Cu ogive' of the Geant4 study (lnl/FEASIBILITY_SIM.md §19.3)."),
+         note="Already built (Dylan, 19 Nov 2026): R 11 mm, 300 µm wall. It is the 'Cu hemisphere' of the two-arm Geant4 runs L18 and L19 (lnl_x17 sim2arm). It is not the 'Cu ogive' of the 27 Oct sketch (lnl/FEASIBILITY_SIM.md §19.3); corrected 6 Dec 2026."),
 ]
 
 AVAIL = dict(ours="ours to take", held="held for MX17 by its owner", lend="lent on request", returned="returned, ask again",

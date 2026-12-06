@@ -63,4 +63,4 @@ What exists, who owns it, where it is and whether a run may take it. Edit `inven
 
 | id | item | qty | owner | where | condition | availability | contact | note |
 |---|---|---|---|---|---|---|---|---|
-| `cu_hemi` | Cu hemisphere target holder (beam-line end) | 1 | INFN LNL | LNL | good | lent on request | Pierfrancesco | Already built (Dylan, 19 Nov 2026); the 'Cu ogive' of the Geant4 study (lnl/FEASIBILITY_SIM.md §19.3). |
+| `cu_hemi` | Cu hemisphere target holder (beam-line end) | 1 | INFN LNL | LNL | good | lent on request | Pierfrancesco | Already built (Dylan, 19 Nov 2026): R 11 mm, 300 µm wall. It is the 'Cu hemisphere' of the two-arm Geant4 runs L18 and L19 (lnl_x17 sim2arm). It is not the 'Cu ogive' of the 27 Oct sketch (lnl/FEASIBILITY_SIM.md §19.3); corrected 6 Dec 2026. |
