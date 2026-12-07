@@ -36,7 +36,8 @@ SHORT = {'be8': '⁸Be', 'he4': '⁴He', 'c12': '¹²C'}
 
 # per key: effort, links, next, contact, updated (default effort 2: every modelled row; 1 if no claim is reachable)
 PEXTRA = {
-    'lnl_cn': dict(effort=4, links=[('LNL page', 'lnl.html'), ('Lithium target study', '../notes/lnl-lithium-target.html'),
+    'lnl_cn': dict(effort=4, links=[('LNL page', 'lnl.html'), ('Feasibility run (interactive)', 'lnl-feasibility.html'),
+                                    ('Feasibility run: items and budget', 'lnl-test-items.html'), ('Lithium target study', '../notes/lnl-lithium-target.html'),
                                     ('Target options', '../notes/lnl-target-options.html'),
                                     ('LNL feasibility deck', '../notes/lnl-x17-feasibility.html'),
                                     ('Target design (interactive)', 'lnl-target.html'),

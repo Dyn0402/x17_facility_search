@@ -410,7 +410,8 @@ EXTRA['lnl_cn']['next'] = ('PROPOSAL (18 Nov): Pierfrancesco says ask for an X17
                            'AN2000 for the 441 keV calibration. Scaling estimate: 5 d at 1.10 MeV give an expected 90 % limit of 1.5-1.8 x R(ATOMKI), 0.8-0.9 x with two '
                            'liquid cells. Draft, plan and page in repo lnl_x17; submit by 9 Dec. ') + EXTRA['lnl_cn']['next'].split('TEST RUN (18 Nov)')[0] + \
                           'TEST RUN (18 Nov)' + EXTRA['lnl_cn']['next'].split('TEST RUN (18 Nov)', 1)[1]
-EXTRA['lnl_cn']['links'] = [('Feasibility run: plan, proposal, tasks (interactive)', 'lnl-feasibility.html')] + EXTRA['lnl_cn']['links']
+EXTRA['lnl_cn']['links'] = [('Feasibility run: plan, proposal, tasks (interactive)', 'lnl-feasibility.html'),
+                            ('Feasibility run: items, budget, 3D model of the set-up', 'lnl-test-items.html')] + EXTRA['lnl_cn']['links']
 
 # 2026-11-19: the two-arm run simulated (lnl_x17 sim2arm).
 EXTRA['lnl_cn']['next'] = ('GEANT4 TWO ARMS (19 Nov): 5 d at 1.10 MeV, 11 um Li: expected 90 % limit 0.9-1.2 x R(ATOMKI) with liquid cells, '
