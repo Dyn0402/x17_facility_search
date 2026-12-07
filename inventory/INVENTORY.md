@@ -1,4 +1,4 @@
-# MX17 hardware inventory (generated from `inventory.py`, 2026-11-25)
+# MX17 hardware inventory (generated from `inventory.py`, 2026-12-07)
 
 What exists, who owns it, where it is and whether a run may take it. Edit `inventory.py`, then rerun it.
 
@@ -64,3 +64,10 @@ What exists, who owns it, where it is and whether a run may take it. Edit `inven
 | id | item | qty | owner | where | condition | availability | contact | note |
 |---|---|---|---|---|---|---|---|---|
 | `cu_hemi` | Cu hemisphere target holder (beam-line end) | 1 | INFN LNL | LNL | good | lent on request | Pierfrancesco | Already built (Dylan, 19 Nov 2026): R 11 mm, 300 µm wall. It is the 'Cu hemisphere' of the two-arm Geant4 runs L18 and L19 (lnl_x17 sim2arm). It is not the 'Cu ogive' of the 27 Oct sketch (lnl/FEASIBILITY_SIM.md §19.3); corrected 6 Dec 2026. |
+
+## Site and mechanics
+
+| id | item | qty | owner | where | condition | availability | contact | note |
+|---|---|---|---|---|---|---|---|---|
+| `ntof_frame` | n_TOF arm frame: aluminium profile box with four arm slots, black chamber and wall brackets | 1 | (ask) INFN Roma (Cisbani / De Angelis built the Micromegas supports, Jun 2026) | CERN n_TOF EAR2 (ask: still assembled?) | good | lent on request | Pierfrancesco | Held the four arms around the vertical EAR2 beam, windows at ±204 mm (photos 2–22 Jul 2026; lnl_x17 mechanics/CAD_INVENTORY.md). Outer size ~0.8 m, estimated from photos; no CAD in hand (the 30 Mar 2026 WeTransfer 'x17-x4' STEP expired). Baseline stand of the LNL two-arm test (Dylan, 7 Dec 2026). |
+| `ls_holders` | Liquid-cell holders, Bosch 30 × 30 profile (600/800/200 mm members) | 4 | MX17 collaboration (ask: ordered through CERN on New Ingenia offer OC26-0450, CHF 1,638) | CERN n_TOF EAR2 | good | ours to take | Dylan / Stephan (CEA) | Built 29–30 Jun 2026 at the CERN workshop for the four 45 × 45 cm liquid cans (photo 17 Jul: 63 cm wide). The profile can be recut for the LNL liquid-bar holders. |

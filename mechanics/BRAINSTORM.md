@@ -40,6 +40,12 @@ check of gravity- and cosmic-related systematics.
 At n_TOF the arms stood on the EAR2 floor or a platform, with the beam pipe rising through the middle
 **(ask: how were the arms held? CAD or photos of the n_TOF stand)**. A horizontal beam needs a new structure.
 
+> **Update 2026-12-07.** Photos answer part of this. The arms were held in an aluminium profile box with four slots
+> around the beam, and the liquid cans in 30 × 30 Bosch holders outside it. For the LNL two-arm test the baseline is now
+> to reuse that box on its side, on two new trestles, and to remount the arms between the cosmic and beam positions
+> instead of rolling them (lnl_x17 `mechanics/STAND_REUSE.md`). All the 3D files we have are listed in lnl_x17
+> `mechanics/CAD_INVENTORY.md`. The box's own CAD is still missing.
+
 **Concept: two end rings plus rails.** Put one square or round ring upstream and one downstream, both
 outside the trigger stack's ±25–27 cm along the beam. Join them with four longitudinal rails, and bolt each
 arm to two rails. This keeps all structure outside the lepton acceptance, because it sits along the beam

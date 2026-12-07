@@ -31,7 +31,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-UPDATED = "2026-11-25"
+UPDATED = "2026-12-07"
 HERE = Path(__file__).resolve().parent
 
 CATS = dict(mm="Micromegas", readout="Micromegas readout", scint="Scintillators", trigger="Trigger logic and cables",
@@ -120,6 +120,16 @@ ASSETS = [
          note="Not Dylan's (19 Nov 2026); kept for MX17 at CEA with the DREAM core (Dylan, 25 Nov 2026)."),
     dict(id="switch", name="Network switch", qty="1", cat="daq", owner="Dylan", where="with Dylan", cond="good", avail="ours",
          contact="Dylan", budget="", note="Dylan's own (19 Nov 2026)."),
+    # --- Site and mechanics
+    dict(id="ntof_frame", name="n_TOF arm frame: aluminium profile box with four arm slots, black chamber and wall brackets", qty="1", cat="site",
+         owner="(ask) INFN Roma (Cisbani / De Angelis built the Micromegas supports, Jun 2026)", where="CERN n_TOF EAR2 (ask: still assembled?)", cond="good",
+         avail="lend", contact="Pierfrancesco",
+         note="Held the four arms around the vertical EAR2 beam, windows at ±204 mm (photos 2–22 Jul 2026; lnl_x17 mechanics/CAD_INVENTORY.md). Outer size ~0.8 m, "
+              "estimated from photos; no CAD in hand (the 30 Mar 2026 WeTransfer 'x17-x4' STEP expired). Baseline stand of the LNL two-arm test (Dylan, 7 Dec 2026)."),
+    dict(id="ls_holders", name="Liquid-cell holders, Bosch 30 × 30 profile (600/800/200 mm members)", qty="4", cat="site",
+         owner="MX17 collaboration (ask: ordered through CERN on New Ingenia offer OC26-0450, CHF 1,638)", where="CERN n_TOF EAR2", cond="good", avail="ours",
+         contact="Dylan / Stephan (CEA)",
+         note="Built 29–30 Jun 2026 at the CERN workshop for the four 45 × 45 cm liquid cans (photo 17 Jul: 63 cm wide). The profile can be recut for the LNL liquid-bar holders."),
     # --- Target
     dict(id="cu_hemi", name="Cu hemisphere target holder (beam-line end)", qty="1", cat="target", owner="INFN LNL", where="LNL",
          cond="good", avail="lend", contact="Pierfrancesco", budget="chamber",
