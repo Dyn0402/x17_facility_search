@@ -79,7 +79,7 @@ ASSETS = [
     # --- Scintillators
     dict(id="walls", name="SiPM walls, 20 EJ-212 bars each, + summing boards", qty="4", cat="scint", owner="INFN (bars bought by INFN Torino)",
          where="(ask)", cond="partial", avail="lend", contact="Pierfrancesco / G. Gervino", budget="sipmcomp",
-         note="16 of 20 bars read per wall (ganged LEMO outputs). Pierfrancesco: usable for the LNL run (18 Nov 2026)."),
+         note="16 of 20 bars read per wall at n_TOF (ganged LEMO outputs, 4 bars each). Summing boards: INFN Milano 'SiPM gamma-flash recovery' Rev.01, 12 bar-end inputs, 3 group outputs (OUT1-3), a 4th output and a TTL ENABLE each; 12 at n_TOF (2 per bar end on two walls, 1 on the other two; Dylan's photos of 17 Jul 2026). Pierfrancesco: usable for the LNL run (18 Nov 2026)."),
     dict(id="bars_spare", name="EJ-212 spare bars 3 × 26 × 500 mm", qty="8", cat="scint", owner="INFN Torino", where="(ask)", cond="good",
          avail="lend", contact="G. Gervino", budget="", note="TNE 00412/2025: 88 bought = 80 + 8 spares."),
     dict(id="plast_small", name="Plastic scintillators 20 × 30 × 2 cm", qty="8", cat="scint", owner="(ask) lender", where="(ask)", cond="good",

@@ -28,7 +28,7 @@ What exists, who owns it, where it is and whether a run may take it. Edit `inven
 
 | id | item | qty | owner | where | condition | availability | contact | note |
 |---|---|---|---|---|---|---|---|---|
-| `walls` | SiPM walls, 20 EJ-212 bars each, + summing boards | 4 | INFN (bars bought by INFN Torino) | (ask) | partial | lent on request | Pierfrancesco / G. Gervino | 16 of 20 bars read per wall (ganged LEMO outputs). Pierfrancesco: usable for the LNL run (18 Nov 2026). |
+| `walls` | SiPM walls, 20 EJ-212 bars each, + summing boards | 4 | INFN (bars bought by INFN Torino) | (ask) | partial | lent on request | Pierfrancesco / G. Gervino | 16 of 20 bars read per wall at n_TOF (ganged LEMO outputs, 4 bars each). Summing boards: INFN Milano 'SiPM gamma-flash recovery' Rev.01, 12 bar-end inputs, 3 group outputs (OUT1-3), a 4th output and a TTL ENABLE each; 12 at n_TOF (2 per bar end on two walls, 1 on the other two; Dylan's photos of 17 Jul 2026). Pierfrancesco: usable for the LNL run (18 Nov 2026). |
 | `bars_spare` | EJ-212 spare bars 3 × 26 × 500 mm | 8 | INFN Torino | (ask) | good | lent on request | G. Gervino | TNE 00412/2025: 88 bought = 80 + 8 spares. |
 | `plast_small` | Plastic scintillators 20 × 30 × 2 cm | 8 | (ask) lender | (ask) | good | lent on request | Pierfrancesco | Two per arm at n_TOF. Available again for LNL (Pierfrancesco). |
 | `pmt_small` | PMTs for the small plastics | 8 | (ask) lender | back with the lender | good | returned, ask again | Pierfrancesco | Went back after n_TOF; must be found again. |

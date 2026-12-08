@@ -186,7 +186,7 @@
    "avail": "lend",
    "contact": "Pierfrancesco / G. Gervino",
    "budget": "sipmcomp",
-   "note": "16 of 20 bars read per wall (ganged LEMO outputs). Pierfrancesco: usable for the LNL run (18 Nov 2026)."
+   "note": "16 of 20 bars read per wall at n_TOF (ganged LEMO outputs, 4 bars each). Summing boards: INFN Milano 'SiPM gamma-flash recovery' Rev.01, 12 bar-end inputs, 3 group outputs (OUT1-3), a 4th output and a TTL ENABLE each; 12 at n_TOF (2 per bar end on two walls, 1 on the other two; Dylan's photos of 17 Jul 2026). Pierfrancesco: usable for the LNL run (18 Nov 2026)."
   },
   {
    "id": "bars_spare",
