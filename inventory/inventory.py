@@ -64,10 +64,11 @@ ASSETS = [
          avail="ours", contact="Dylan", budget="", note="At CEA (Dylan, 25 Nov 2026). Role and condition to write down (ask)."),
     dict(id="m2card", name="M2 cards", qty="16", cat="readout", owner="MX17 collaboration (ask)", where="CEA Saclay", cond="unknown",
          avail="ours", contact="Dylan", budget="", note="At CEA (Dylan, 25 Nov 2026). Role and condition to write down (ask)."),
-    dict(id="dream", name="DREAM DAQ core: TCM + network card + large NIM module", qty="1 TCM, 1 network card, 1 NIM module", cat="readout",
+    dict(id="dream", name="DREAM DAQ core: TCM + network card + the DREAM rack with its NIM bin", qty="1 TCM, 1 network card, 1 rack with a NIM bin", cat="readout",
          owner="CEA Saclay", where="CEA Saclay", cond="good", avail="held", contact="Stephan (CEA)", budget="dream",
-         note="Kept for MX17 at CEA (Dylan, 25 Nov 2026). The FEUs and the cables are separate (dream_feu, dreamcab). Is the large NIM "
-              "module the NIM bin that the budget counts on with DREAM (ask)? Liability ~€72k for the full n_TOF system. The TCM busy "
+         note="Kept for MX17 at CEA (Dylan, 25 Nov 2026). The FEUs and the cables are separate (dream_feu, dreamcab). The DREAM rack "
+              "has its own NIM bin, which held the N1081Bs at n_TOF (Dylan, 8 Dec 2026). The TCM ↔ FEU links are plain Ethernet "
+              "cables that come with the FEUs; the rack also holds the network card, the FEU and TCM network cables and the FEU LV cables (Dylan, 8 Dec). The 10 GbE PC card is Dylan's own (dylan_nic). Liability ~€72k for the full n_TOF system. The TCM busy "
               "output has no LEMO fitted yet (daq_trigger/PLAN.md §4.2)."),
     dict(id="dream_feu", name="DREAM FEUs", qty="8 used at n_TOF", cat="readout", owner="CEA Saclay", where="CEA Saclay (common pool)",
          cond="good", avail="lend", contact="Stephan (CEA)", budget="dream",
@@ -119,7 +120,12 @@ ASSETS = [
          avail="held", contact="Stephan (CEA)", budget="daqpc",
          note="Not Dylan's (19 Nov 2026); kept for MX17 at CEA with the DREAM core (Dylan, 25 Nov 2026)."),
     dict(id="switch", name="Network switch", qty="1", cat="daq", owner="Dylan", where="with Dylan", cond="good", avail="ours",
-         contact="Dylan", budget="", note="Dylan's own (19 Nov 2026)."),
+         contact="Dylan", budget="", note="Dylan's own (19 Nov 2026): the high-speed switch of the n_TOF DAQ (from 22 Jul 2026). Model not "
+              "written down. Dylan brings it to LNL (8 Dec 2026)."),
+    dict(id="dylan_nic", name="10 GbE PCIe network card, TP-Link TX401 (AQC113)", qty="1", cat="daq", owner="Dylan", where="in the CEA DAQ PC (ask) or with Dylan",
+         cond="good", avail="ours", contact="Dylan", budget="",
+         note="Dylan's own (8 Dec 2026). Fitted in the DAQ PC at n_TOF on 22 Jul 2026 for the raw DREAM data (nTof_x17_DAQ "
+              "docs/network_upgrade_10g/). Dylan brings it to LNL with his switch."),
     # --- Site and mechanics
     dict(id="ntof_frame", name="n_TOF arm frame: aluminium profile box with four arm slots, black chamber and wall brackets", qty="1", cat="site",
          owner="(ask) INFN Roma (Cisbani / De Angelis built the Micromegas supports, Jun 2026)", where="CERN n_TOF EAR2 (ask: still assembled?)", cond="good",

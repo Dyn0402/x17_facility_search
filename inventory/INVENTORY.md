@@ -20,7 +20,7 @@ What exists, who owns it, where it is and whether a run may take it. Edit `inven
 | `m1ital` | M1 multiplex cards, bad (Italian) | 20 | MX17 collaboration (ask) | CEA Saclay | partial | ours to take | Dylan | Noisy at n_TOF (B, C, D) and on E; replacing them is budget item m1. 20 bad M1 cards at CEA (Dylan, 25 Nov 2026; was counted as 12). |
 | `m4card` | M4 cards | 4 | MX17 collaboration (ask) | CEA Saclay | unknown | ours to take | Dylan | At CEA (Dylan, 25 Nov 2026). Role and condition to write down (ask). |
 | `m2card` | M2 cards | 16 | MX17 collaboration (ask) | CEA Saclay | unknown | ours to take | Dylan | At CEA (Dylan, 25 Nov 2026). Role and condition to write down (ask). |
-| `dream` | DREAM DAQ core: TCM + network card + large NIM module | 1 TCM, 1 network card, 1 NIM module | CEA Saclay | CEA Saclay | good | held for MX17 by its owner | Stephan (CEA) | Kept for MX17 at CEA (Dylan, 25 Nov 2026). The FEUs and the cables are separate (dream_feu, dreamcab). Is the large NIM module the NIM bin that the budget counts on with DREAM (ask)? Liability ~€72k for the full n_TOF system. The TCM busy output has no LEMO fitted yet (daq_trigger/PLAN.md §4.2). |
+| `dream` | DREAM DAQ core: TCM + network card + the DREAM rack with its NIM bin | 1 TCM, 1 network card, 1 rack with a NIM bin | CEA Saclay | CEA Saclay | good | held for MX17 by its owner | Stephan (CEA) | Kept for MX17 at CEA (Dylan, 25 Nov 2026). The FEUs and the cables are separate (dream_feu, dreamcab). The DREAM rack has its own NIM bin, which held the N1081Bs at n_TOF (Dylan, 8 Dec 2026). The TCM ↔ FEU links are plain Ethernet cables that come with the FEUs; the rack also holds the network card, the FEU and TCM network cables and the FEU LV cables (Dylan, 8 Dec). The 10 GbE PC card is Dylan's own (dylan_nic). Liability ~€72k for the full n_TOF system. The TCM busy output has no LEMO fitted yet (daq_trigger/PLAN.md §4.2). |
 | `dream_feu` | DREAM FEUs | 8 used at n_TOF | CEA Saclay | CEA Saclay (common pool) | good | lent on request | Stephan (CEA) | Back in CEA's common pool after n_TOF (Dylan, 25 Nov 2026): ask for them for each run. |
 | `dreamcab` | FEU ↔ M1 cables, 2 m | 64 used at n_TOF | CEA Saclay | CEA Saclay (common pool) | good | lent on request | Stephan (CEA) | Back in CEA's common pool with the FEUs (Dylan, 25 Nov 2026): ask for them for each run. |
 
@@ -50,7 +50,8 @@ What exists, who owns it, where it is and whether a run may take it. Edit `inven
 |---|---|---|---|---|---|---|---|---|
 | `adq14` | n_TOF ADQ14 digitizers | (n_TOF) | CERN n_TOF | CERN n_TOF | good | stays at its facility | n_TOF | Recorded the scintillators at n_TOF; they stay there. |
 | `daqpc` | DAQ PC (DREAM + run control) | 1 | CEA Saclay | CEA Saclay | good | held for MX17 by its owner | Stephan (CEA) | Not Dylan's (19 Nov 2026); kept for MX17 at CEA with the DREAM core (Dylan, 25 Nov 2026). |
-| `switch` | Network switch | 1 | Dylan | with Dylan | good | ours to take | Dylan | Dylan's own (19 Nov 2026). |
+| `switch` | Network switch | 1 | Dylan | with Dylan | good | ours to take | Dylan | Dylan's own (19 Nov 2026): the high-speed switch of the n_TOF DAQ (from 22 Jul 2026). Model not written down. Dylan brings it to LNL (8 Dec 2026). |
+| `dylan_nic` | 10 GbE PCIe network card, TP-Link TX401 (AQC113) | 1 | Dylan | in the CEA DAQ PC (ask) or with Dylan | good | ours to take | Dylan | Dylan's own (8 Dec 2026). Fitted in the DAQ PC at n_TOF on 22 Jul 2026 for the raw DREAM data (nTof_x17_DAQ docs/network_upgrade_10g/). Dylan brings it to LNL with his switch. |
 
 ## Power
 
