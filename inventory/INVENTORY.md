@@ -50,7 +50,7 @@ What exists, who owns it, where it is and whether a run may take it. Edit `inven
 |---|---|---|---|---|---|---|---|---|
 | `adq14` | n_TOF ADQ14 digitizers | (n_TOF) | CERN n_TOF | CERN n_TOF | good | stays at its facility | n_TOF | Recorded the scintillators at n_TOF; they stay there. |
 | `daqpc` | DAQ PC (DREAM + run control) | 1 | CEA Saclay | CEA Saclay | good | held for MX17 by its owner | Stephan (CEA) | Not Dylan's (19 Nov 2026); kept for MX17 at CEA with the DREAM core (Dylan, 25 Nov 2026). |
-| `switch` | Network switch | 1 | Dylan | with Dylan | good | ours to take | Dylan | Dylan's own (19 Nov 2026): the high-speed switch of the n_TOF DAQ (from 22 Jul 2026). Model not written down. Dylan brings it to LNL (8 Dec 2026). |
+| `switch` | Network switch, GiGaPlus S25-0802T (8 × 2.5 GbE + 2 × 10 GbE, unmanaged) | 1 | Dylan | with Dylan | good | ours to take | Dylan | Dylan's own (19 Nov 2026): the high-speed switch of the n_TOF DAQ (from 22 Jul 2026; jumbo frames passed). Amazon B0FS5XS5M9. Dylan brings it to LNL (8 Dec 2026). |
 | `dylan_nic` | 10 GbE PCIe network card, TP-Link TX401 (AQC113) | 1 | Dylan | in the CEA DAQ PC (ask) or with Dylan | good | ours to take | Dylan | Dylan's own (8 Dec 2026). Fitted in the DAQ PC at n_TOF on 22 Jul 2026 for the raw DREAM data (nTof_x17_DAQ docs/network_upgrade_10g/). Dylan brings it to LNL with his switch. |
 
 ## Power

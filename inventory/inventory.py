@@ -119,9 +119,9 @@ ASSETS = [
     dict(id="daqpc", name="DAQ PC (DREAM + run control)", qty="1", cat="daq", owner="CEA Saclay", where="CEA Saclay", cond="good",
          avail="held", contact="Stephan (CEA)", budget="daqpc",
          note="Not Dylan's (19 Nov 2026); kept for MX17 at CEA with the DREAM core (Dylan, 25 Nov 2026)."),
-    dict(id="switch", name="Network switch", qty="1", cat="daq", owner="Dylan", where="with Dylan", cond="good", avail="ours",
-         contact="Dylan", budget="", note="Dylan's own (19 Nov 2026): the high-speed switch of the n_TOF DAQ (from 22 Jul 2026). Model not "
-              "written down. Dylan brings it to LNL (8 Dec 2026)."),
+    dict(id="switch", name="Network switch, GiGaPlus S25-0802T (8 × 2.5 GbE + 2 × 10 GbE, unmanaged)", qty="1", cat="daq", owner="Dylan", where="with Dylan", cond="good", avail="ours",
+         contact="Dylan", budget="", note="Dylan's own (19 Nov 2026): the high-speed switch of the n_TOF DAQ (from 22 Jul 2026; jumbo frames passed). "
+              "Amazon B0FS5XS5M9. Dylan brings it to LNL (8 Dec 2026)."),
     dict(id="dylan_nic", name="10 GbE PCIe network card, TP-Link TX401 (AQC113)", qty="1", cat="daq", owner="Dylan", where="in the CEA DAQ PC (ask) or with Dylan",
          cond="good", avail="ours", contact="Dylan", budget="",
          note="Dylan's own (8 Dec 2026). Fitted in the DAQ PC at n_TOF on 22 Jul 2026 for the raw DREAM data (nTof_x17_DAQ "
