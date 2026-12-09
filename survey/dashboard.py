@@ -452,9 +452,14 @@ EXTRA['lnl_cn']['next'] = ('BEAM DAYS (26 Nov): the CN can run 24/24 incl. weeke
 EXTRA['lnl_cn']['next'] = ('PF REVIEW (3 Dec): request now 9 beam days (+1 for the accelerator energy calibration); cosmics one week in his lab, no beam time; '
                            'H2+ possible but at the CN limit (15 deg line test planned). Open: 9 beam days or 7 weekdays + a weekend; his new target. ') + EXTRA['lnl_cn']['next']
 EXTRA['lnl_cn']['updated'] = '2026-12-03'
+# 2026-12-09: INFN sign-off (lnl_x17 correspondence/2026-12-09_cosentino_go_ahead.md).
+EXTRA['lnl_cn']['next'] = ('SUBMIT (9 Dec): the INFN co-proponents decided to submit (Gigi Cosentino). Digitizers from INFN groups, PMTs/HV/cables to be sourced, '
+                           'DREAM loan to be signed by the LNL director (all unconfirmed). Pierfrancesco is ill, so Dylan submits by 10 Dec 23:59 CET. ') + EXTRA['lnl_cn']['next']
+EXTRA['lnl_cn']['updated'] = '2026-12-09'
 
 # A dated log for the page; newest first.
 LOG = [
+    ('2026-12-09', 'LNL slot 1: the INFN co-proponents decided to submit the proposal (Gigi Cosentino, 9 Dec). They expect to find the digitizers among INFN groups and the PMTs, HV and cables somehow; the DREAM loan agreement needs the LNL director to sign. Pierfrancesco is ill, so Dylan submits by 10 Dec, 23:59 CET.', 'lnl_cn'),
     ('2026-12-03', 'LNL slot 1: Pierfrancesco reviewed the proposal. The request is now 9 beam days, one for the energy calibration of the accelerator; the 5.9 beam days at 1.10 MeV and the reach are unchanged. Cosmic rays are measured for a week in his laboratory before the beam time, using no beam time. H2+ at 0.883 MV is possible but at the limit of the CN; a one-day test on the 15 deg line is planned (lnl_x17 correspondence/2026-12-03_mastinu_proposal_review/).', 'lnl_cn'),
     ('2026-11-27', 'LNL slot 1: a beam day is now simply 18 h of CN beam (Dylan; was 24 h at 80 % = 19.2 h). The 8 beam days are 144 h; 106 h (5.9 beam days) at 1.10 MeV with the arms opposite give 2.8 x R(ATOMKI) (3.6 / 4.8 x as at n_TOF / no liquid), 260 beam days to 3 sigma. The proposal body may take 5 pages (LNL submission page), so the figures are full width and the references a standard list.', 'lnl_cn'),
     ('2026-11-26', 'LNL slot 1: Pierfrancesco says the CN can run 24 hours a day, weekends included. The request is now 8 beam days (24 h at 80 % operator efficiency, 19.2 h of beam): 5.9 beam days at 1.10 MeV give 2.75 x R(ATOMKI) with the built Cu hemisphere (3.5 / 4.6 x as at n_TOF / no liquid), 244 beam days to 3 sigma. Also: spot below 5 mm FWHM, 70 L of liquid scintillator, a BaF2 or NaI(Tl) γ monitor (lnl_x17 correspondence/2026-11-26_mastinu_cn_answers.md).', 'lnl_cn'),

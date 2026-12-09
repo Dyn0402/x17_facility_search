@@ -21,6 +21,11 @@ marked **(ask)** could not be found publicly and has to come from LNL.
 the second half of 2027. Plan: both arms on cosmics by 14 May, installation from 14 Jun, beam ~5–14 Jul (lnl_x17
 `slot1_feasibility/PLAN.md` §5).
 
+**2026-12-09: the proposal will be submitted.** Gigi Cosentino (INFN LNS) wrote for the INFN co-proponents that they
+decided to submit. They expect to find the digitizers among INFN groups and the PMTs, HV and cables somehow; the DREAM
+loan agreement needs the LNL director's signature. Pierfrancesco is ill, so Dylan submits by 10 Dec, 23:59 CET. lnl_x17
+`correspondence/2026-12-09_cosentino_go_ahead.md`.
+
 **2026-12-03: Pierfrancesco's review of the proposal → 9 beam days.** He asked for one more day for the energy
 calibration of the accelerator, so the request is 9 beam days (day 1 = calibration); the 5.9 beam days at 1.10 MeV and
 the reach are unchanged. Cosmic rays: one week in his laboratory before the beam time, no beam time. H₂⁺ at 0.883 MV is
