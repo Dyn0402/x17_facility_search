@@ -1,5 +1,57 @@
 # Handoff
 
+## Scintillator options behind the wall: performance against cost — updated 2026-12-09 (dylan-MS-7C84)
+
+**Resume:** read `trigger_scint/SCINT_OPTIONS.md` §0; the next real step is the Geant4 run of its §10 item 3.
+
+**Goal:** Dylan asked for creative, affordable and still optimal ways to do the scintillation behind the SiPM walls, as
+a series of options with performance against cost, using the 70 L of JUNO liquid, and checking three things: stopping
+the X17 pairs, separating cosmics by energy as ATOMKI does, and the γ background.
+
+**Done:**
+- `trigger_scint/scint_options.py`: 14 options (small plastics, 2 cm plate, LAB cells of 2 / 5 / 8 cm with 3 or 10 mm
+  windows, bars, square tubes, LAB + back plate, PVT 5 / 6 / 8 cm, three stacked plates). No new Geant4 run: the T1
+  depth profiles are transplanted to the LNL pairs by lepton energy (checked against the LNL Geant4 5 cm plates),
+  cosmics are straight lines (checked against L4), γ from `gamma_toy.py`, cost from `costs.py`.
+- `trigger_scint/SCINT_OPTIONS.md`: the note. Depth is a threshold (≥ 4–5 cm halves the days; flat above 5 cm), then
+  coverage, then the window (10 mm acrylic +40 %, 3–4 mm right). Resolution 4–100 pe/MeV, bars or one cell, back plate,
+  veto: each < 10 % in a counting analysis. Thickness removes through-going cosmics by energy. γ at LNL harmless with
+  the calorimeter out of the PAIR trigger.
+- Recommendation: one LAB cell per arm, 58 × 58 × 8 cm for two arms (~€5k, 54 L), 58 × 58 × 5 cm for four arms from the
+  70 L (~€9k), 3–4 mm ribbed window, the 8 borrowed tubes; fallback 5–6 cm PVT plates. Against the budgeted four small
+  plastics per arm: 3.8 times fewer days.
+- Pointers in `lnl_x17/liquid/LIQUID_PLAN.md` §9d and its HANDOFF. `trigger_scint/README.md` read-first line.
+
+**Not done:** no deck, no site page, no budget-page options (`budget/items.py`), no change to
+`lnl_x17/planning/test_items.py` or `reach_cost.py`. These wait for Dylan's decision.
+
+**Next steps:**
+1. Geant4 (MX17_Full_Geant, lxplus): LNL two-arm geometry with a 58 × 58 × 8 cm and × 5 cm LAB cell behind a 3 mm
+   acrylic window, and a 5 cm PVT plate; X17, 18.15 and 15.1 MeV pairs, ⁸Be γ, L15 cosmics; wall-only PAIR trigger.
+   It decides the three things the estimate cannot: cosmic events that are not through-going muons, whether the
+   resolution matters in the reach fit (so whether one tube per end is enough), and the absolute days.
+2. Prototype cell with a 3–4 mm ribbed window (planned for mid-February as a bar): pe/MeV with one and two tubes per
+   end, position response, tightness.
+3. Chase the TNE raw-plate quote (Gervino): it decides liquid against PVT for four arms.
+4. (ask) Pierfrancesco: where the 70 L are and how they were stored; more LAB from the JUNO groups; spare 3" KM3NeT
+   tubes at INFN.
+
+**Gotchas:**
+- The "relative days" are a one-window counting estimate (B/S², statistics only), anchored on TWO_ARM_STUDY §2. They are
+  not reach-fit days. The pair-mass toy of LIQUID_PLAN §4 values resolution (×0.71 from 10 to 20 pe/MeV); this
+  estimate does not.
+- The T1 library has the extended ILL cell as its source. The 70 × 70 cm T1 sub-slab stands for "covers the wall's
+  shadow" (58 × 58 cm for the LNL point source). The coverage scan is therefore pessimistic for LNL.
+- The 15.1 MeV line is sharp in the estimate; the real γ₁ is broad, so the real rejection is weaker for every option.
+- The window stress numbers (3 mm → ~6 MPa at 15 cm rib spacing) are textbook plate estimates, not an engineering check.
+- Several prices in §7–§8 are web-search snippets of 9 Dec (marked in the text). No quote exists for the cells or LAB.
+
+**Key files & commands:**
+- `trigger_scint/SCINT_OPTIONS.md`, `trigger_scint/out/figures/scint_options.png`
+- `~/PycharmProjects/nTof_x17/.venv/bin/python trigger_scint/scint_options.py` (~1 min; `--post` = cost table and
+  figure only). Inputs on `$WORK_DATA/x17_facility_search/`: `trig_T1/G1_X17/` (from
+  `lxplus:/eos/experiment/ntof/data/x17/ill/trig/T1/G1_X17/parts/`), `sel_v3/`, `lnl_sel_v3/`.
+
 ## Back calorimeter: PMT count, energy and cosmics, the arm stack — updated 2026-12-09 (dylan-MS-7C84)
 
 **Resume:** recorded in `trigger_scint/TRIGGER_OPTIONS.md` §8.8; Dylan will follow up on the liquids.

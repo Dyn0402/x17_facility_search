@@ -1,5 +1,7 @@
 # trigger_scint — fixing the trigger-scintillator acceptance
 
+**Update 2026-12-09 (`SCINT_OPTIONS.md`): the scintillator behind the wall as a series of options, performance against cost.** Scaling estimate on the Geant4 T1 depth profiles (no new run). Depth is what matters: below ~4 cm of LAB or plastic the beam days double, from 5 cm they are flat. Then coverage of the wall's shadow, then a thin front window (10 mm acrylic costs +40 %, 3–4 mm is right). Energy resolution (4–100 pe/MeV), bars against one cell, a plate behind the liquid and a veto layer each change the days by < 10 % in a counting analysis. Thickness removes the through-going cosmics by energy, as at ATOMKI. At LNL the γ rates are harmless if the calorimeter stays out of the PAIR trigger. Recommended: one LAB cell per arm (58 × 58 × 8 cm for two arms, ~€5k, 54 L; × 5 cm for four arms from the 70 L, ~€9k), 3–4 mm ribbed window, the 8 borrowed tubes; fallback 5–6 cm PVT plates (+€2–10k for two arms, set by the pending raw-plate quote). Figure: `out/figures/scint_options.png`.
+
 **Update 2026-12-09 (`TRIGGER_OPTIONS.md` §8.8):** a 70 × 60 × 2 cm plate wants 2 PMTs (one per end; 4 doubles the light but not the uniformity, ~€87k vs ~€40k for four arms with fast 2"). A 2 cm plate is no calorimeter and cannot separate cosmics by energy; 6–8 cm moves the cosmic E_sum to 30–40 MeV (ATOMKI's 8 cm blocks give their 32 MeV peak, arXiv:2612.11335). Arm stack: MM → SiPM wall (trigger, timing) → 6–8 cm calorimeter directly behind; no thin liquid layer in between (it would stop the median lepton). LAB bars need a thin (3–5 mm) front wall.
 
 **Update 2026-11-19: σ_t is measured.** n_TOF beam-off cosmics through arms A and C give **0.52–0.64 ns per arm** for the as-built SiPM walls (0.95 ns for the plastics) with the n_TOF readout (nTof_x17 `ntof_cosmics/results/ac_tof/report.html`; `sipm_wall/measured_timing.py` is what the code reads). The older "n_TOF 5 ns" was the pulse fit under beam, not the detector. The `base` scenario of `bkg_reach.py` now uses it (was 0.5 ns); its outputs are not yet re-run.
@@ -37,6 +39,7 @@ wall, not the Micromegas, sets the cap.
 
 | file | what it is |
 |---|---|
+| `SCINT_OPTIONS.md`, `scint_options.py` | 2026-12-09: options for the scintillator behind the wall (liquid, plates, stacks), relative beam days, cosmics, γ rates and cost; outputs `out/scint_options*.csv` |
 | `STATUS.md` | Run log and handoff: code/branch, lxplus paths, the T0/T1 runs, validation, open items for the next session |
 | `TRIGGER_OPTIONS.md` | The write-up: acceptance vs size, thickness and calorimetry, optics/PMT, DAQ, costs, recommendation |
 | `analyze.py` | Builds `out/options.csv` and the figures from the acceptance tables, the optics toy and the cost model |
