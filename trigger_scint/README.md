@@ -1,5 +1,7 @@
 # trigger_scint — fixing the trigger-scintillator acceptance
 
+**Update 2026-12-09 (`TRIGGER_OPTIONS.md` §8.8):** a 70 × 60 × 2 cm plate wants 2 PMTs (one per end; 4 doubles the light but not the uniformity, ~€87k vs ~€40k for four arms with fast 2"). A 2 cm plate is no calorimeter and cannot separate cosmics by energy; 6–8 cm moves the cosmic E_sum to 30–40 MeV (ATOMKI's 8 cm blocks give their 32 MeV peak, arXiv:2612.11335). Arm stack: MM → SiPM wall (trigger, timing) → 6–8 cm calorimeter directly behind; no thin liquid layer in between (it would stop the median lepton). LAB bars need a thin (3–5 mm) front wall.
+
 **Update 2026-11-19: σ_t is measured.** n_TOF beam-off cosmics through arms A and C give **0.52–0.64 ns per arm** for the as-built SiPM walls (0.95 ns for the plastics) with the n_TOF readout (nTof_x17 `ntof_cosmics/results/ac_tof/report.html`; `sipm_wall/measured_timing.py` is what the code reads). The older "n_TOF 5 ns" was the pulse fit under beam, not the detector. The `base` scenario of `bkg_reach.py` now uses it (was 0.5 ns); its outputs are not yet re-run.
 
 Started 2026-10-02. Facility-independent: what it takes to make the MX17

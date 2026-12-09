@@ -486,3 +486,142 @@ TNE's milled-block price (€0.26/cm³, ~€8.2k a plate) is a mid reference: if
 - Budget page Upgrade: €274k → **€266k (214–399k)**. Lean and Self borrow the small plastics, so they do not change.
 - Gervino has asked TNE to quote raw plates; no answer yet. That quote replaces this model. A 5 cm plate at €2k (Pierfrancesco) would
   need large raw sheets to be ×4 cheaper per cm³ than milled 500 cm³ blocks.
+
+### 8.8 Update 2026-12-09: one 70 × 60 × 2 cm plate, how many PMTs; energy and cosmics; the full arm stack
+
+Three questions from Dylan on 9 Dec. The first two are toy and table studies. None of the numbers below comes from a
+new Geant4 run.
+
+#### 8.8.1 A 70 × 60 × 2 cm plate read by 1, 2 or 4 PMTs (`plate_readout_7060.py`)
+
+Dylan's idea: one 70 × 60 × 2 cm plate per arm, prepared in-house, possibly read by 2 or 4 PMTs because of light
+propagation. We ran the ray-trace of §4 on this plate. The PMTs sit on the 60 cm ends behind fishtail guides, and the
+edges are finished in-house (TIR 0.95 per bounce). The light is emitted at three depths. Absolute pe/MeV are optimistic
+by ~1.5–2×, so only the rows should be compared.
+
+| readout, PVT, 2" tubes | pe/MeV (toy) | non-uniformity (rms) | min/max | σt at 5 MeV |
+|---|---|---|---|---|
+| 1 PMT, far end wrapped | 55 | 27 % | 0.46 | 137 ps |
+| 2 PMTs, one per end | 85 | 11 % | 0.74 | 103 ps |
+| 4 PMTs, two per end (30 cm fishtails) | 170 | 11 % | 0.74 | 99 ps |
+| 4 PMTs, one on each edge | 126 | 9 % | 0.74 | 81 ps |
+
+With 3" tubes the light is ×2.2 (119 / 187 / 372 / 275 pe/MeV) and the uniformity is the same. With polystyrene the
+light is ~2/3 and the rms is 43 / 17 / 17 / 12 %.
+
+- **A second PMT fixes the light propagation.** With one PMT, a hit at the far end gives about half the light of a
+  hit near the tube. With a PMT at each end, the sum varies by ~11 %, and the Micromegas position corrects the rest.
+- **Two more PMTs on the same ends double the light but do not improve the uniformity.** The non-uniformity comes
+  from the light lost along the 70 cm length.
+- **More light is cheaper through bigger tubes.** 2 × 3" give more light than 4 × 2", with half the channels.
+
+Cost, four arms, PMTs bought, in-house route (`costs.py` central values, k€):
+
+| | 1 PMT/plate | 2 PMTs/plate | 4 PMTs/plate |
+|---|---|---|---|
+| plates, guides, wrapping, housing + economy 2" | 12.9 | 17.7 | 27.3 |
+| the same with fast 2" (~€2.2k each) | 19.3 | 30.5 | 52.9 |
+| HV (N1470, €4,780 per 4 ch, quoted) | 4.8 | 9.6 | 19.1 |
+| second V1730S (16 PMTs + 3–4 trigger-word channels > 16) | – | – | 14.7 |
+| **total, fast 2"** | **~24** | **~40** | **~87** |
+| **total, economy 2"** | **~18** | **~27** | **~61** |
+
+- Each extra PMT costs ~€4k with a fast 2" tube (tube €2.2k, guide €0.6k, HV channel €1.2k), and ~€2.4k with an
+  economy tube.
+- The plate itself (€538 at Pierfrancesco's price, ~€2.2k at TNE's, ~€4.2k at CERN's) shifts all columns equally.
+- The budget page already assumes 8 PMTs and 8 HV channels, which is the 2-PMT case.
+- **Recommendation: 2 PMTs per plate, one per end; 3" tubes if more light is needed.**
+- **But a 2 cm plate is not a calorimeter** (§3, §8.3). Only 1.9 % of X17 pairs are accepted and pass
+  E_sum > 13 MeV with 2 cm, against 12.5 % with 5 cm. See §8.8.2.
+
+#### 8.8.2 Energy and cosmics: the ATOMKI lifetime paper, and our plates (`lnl/sim/cosmic_esum_thickness.py`)
+
+**The paper.** Krasznahorkay et al., "Measuring the lifetime of the X17 particle", arXiv:2612.11335 (7 Dec 2026).
+- The reaction is ³H(p,e⁺e⁻)⁴He at E_p = 900 keV. The result is τ = 4.9 ± 1.2 ps.
+  The E141 reanalysis (arXiv:2607.22102) excludes a long-lived vector X17.
+- Their summed-energy spectra show the external pairs at ~16 MeV and a cosmic peak centred at ~32 MeV. The analysis
+  window is 14 < E_sum < 21 MeV. The cosmics are subtracted with an off-beam spectrum, scaled by the cosmic peak.
+- A top veto (12 bars of 1 × 4.5 × 100 cm) removes half of the cosmics.
+- The spectra start at 10 MeV because of a high CFD threshold. The resolution is FWHM < 1 MeV with thin targets.
+- **The cosmic peak is at 32 MeV because their scintillators are thick.** Their two-arm spectrometer uses EJ-200
+  blocks of 82 × 82 × 80 mm³ (arXiv:2401.11676), sized to stop the leptons. A muon crossing 8 cm leaves ~16 MeV per
+  arm. We have not read the NIM paper on their new spectrometer, and we assume it uses the same blocks.
+
+**Our plates.** We used the LNL Geant4 tables (sel_v3: L4 cosmics and L1 X17 at m = 16.8 MeV, with 75 × 75 × 5 cm
+plates and no LS). The muon plastic deposit is scaled to other thicknesses. The X17 energies are kept at their 5 cm
+values, which is conservative for thicker plates. "Calibrated" is the `lnl_calo` response (a = 0.20 √MeV, c = 5 %).
+The rows are two-arm events before the MM pointing and TOF vetoes.
+
+| plate | cosmic E_sum median | X17 kept in 13–17 MeV | cosmics in 13–17 MeV, per day |
+|---|---|---|---|
+| 2 cm | ~11 MeV | (X17 also at ~9–10 MeV) | no separation |
+| 5 cm (Geant4) | 26 MeV | 77 % | ~13,000 |
+| 6 cm (scaled) | 30 MeV | 77 % | ~2,600 |
+| 8 cm (scaled) | 40 MeV | 77 % | ~40 |
+
+- At 5 cm (ideal energies), the 5th percentile of the cosmic E_sum is 19.1 MeV and the 95th percentile of the X17
+  E_sum is 15.8 MeV. With realistic resolution, 1–4 % of the cosmics land in the window ("poor" plates: 4 %).
+- **At 2 cm, energy cannot separate cosmics.** A muon and an X17 lepton both leave ~4 MeV per arm.
+- **Each extra cm moves the cosmics up by ~5 MeV, while the signal stays.** The containment of the signal saturates at
+  ~6 cm, but the cosmic rejection keeps improving with thickness. At 8 cm we are in the ATOMKI regime.
+
+**How to get the best energy measurement:**
+1. 6–8 cm of PVT (or LAB, §8.8.3), not 2 cm. An 8 cm, 75 × 75 cm plate weighs ~46 kg. Its raw material costs
+   ~€2.9k at Pierfrancesco's price and ~€12k at TNE's. The γ singles rate goes up, which the 2.5 MeV threshold
+   mostly handles.
+2. Both ends read, with large tubes: the light per MeV falls as ~1/T, so 5" PMTs or two 3" PMTs per end at 8 cm.
+3. Keep the whole range on scale, as ATOMKI does. The PMT gain and digitizer range should not saturate a 40–50 MeV
+   two-arm cosmic, and the trigger should have no upper energy cut. The cosmic peak then normalises the cosmic
+   subtraction against beam-off runs. With the path from the MM, it also gives a 10–16 MeV calibration point per arm,
+   right in the signal range (a 2 cm plate's MIP is at 4 MeV).
+4. Continuous calibration: the per-arm cosmic MIP per run (σ_g ≈ 2 %), an MM-position map, and ²⁰⁷Bi / ⁹⁰Sr for the
+   low end.
+5. Combine with MM pointing (−89 % of cosmics with realistic muon directions, `lnl/FEASIBILITY_SIM.md` §19.4), time of
+   flight and, cheaply, a top veto panel.
+6. Bench-test one plate (light, uniformity, linearity to ~15 MeV) before buying four.
+
+**Not done:** a Geant4 run with `--big-plastic 75 75 8` (cosmics and X17) to replace the scaling.
+
+#### 8.8.3 The full arm stack: should the SiPM wall and a thin liquid layer do trigger and timing, with thick plastic behind?
+
+Dylan's question: use the SiPM wall and a thin, wide layer of the JUNO liquid as the trigger and timing layer, with
+thick plastic behind as the calorimeter. The liquid study (`~/PycharmProjects/lnl_x17/liquid/LIQUID_PLAN.md`, 4 Dec)
+already concluded that the liquid should measure the energy, not make the trigger or the timing. Our view is the same,
+for these reasons:
+
+1. **A layer between the wall and the calorimeter takes the energy before it is measured.** The median X17 lepton
+   reaching an arm has ~8.6 MeV, a range of ~4.4 g/cm² of plastic. A 2 cm LAB layer with two 10 mm acrylic walls is
+   ~4.1 g/cm² along the lepton's path (cos ≈ 0.87). The lepton loses ~4 MeV in the liquid and ~5 MeV in the acrylic, so
+   the median lepton stops before the thick plastic. With 3 mm walls the layer still takes ~5.5 MeV. The energy sum
+   would then come from the thin liquid, the poorest calorimeter, and from acrylic that is not measured at all.
+   These are range and stopping-power estimates, not a simulation.
+2. **The trigger does not need it.** The PAIR trigger uses the SiPM walls alone (decided 4 Dec). Geant4 R11 found that
+   a liquid in the trigger leg raises X17 ×2.5, γ₁ pairs ×7 and cosmics ×3.5: the days to 3σ go up ×1.5.
+3. **The timing does not need it.** Geant4 gives 106 / 109 / 110 days for pointing alone, 1 ns TOF and 0.6 ns TOF. LAB
+   (5 ns fast component) is also slower than plastic (2.1 ns). The walls give 0.52–0.64 ns measured, and a thick
+   calorimeter read at both ends gives 0.3–0.6 ns by itself.
+4. It moves the calorimeter out by ~5 cm (a wider plate for the same cone) and adds a second set of PMTs and HV.
+
+**Recommended stack per arm:** Micromegas → SiPM wall, all 20 bars (trigger leg and timing, 3 mm, ~0.6 MeV lost) →
+a 6–8 cm calorimeter directly behind it, covering the cone (~58–60 cm in the n_TOF frame), in 2–3 bars read at both
+ends (energy, cosmic separation, SINGLE trigger) → optionally a top veto panel.
+
+The calorimeter can be liquid or plastic:
+
+| | LAB in acrylic bars, 8 cm | PVT plates, 6–8 cm |
+|---|---|---|
+| material | 70 L in hand: two arms (48 L); four arms need ~97 L | none; raw 60 × 60 × 8 cm ~€1.8k (PF) to ~€7.5k (TNE) |
+| dead material in front | the acrylic front wall: 10 mm ≈ 2.5 MeV per lepton, 3–5 mm ≈ 1 MeV | the wrapping only |
+| light | ~9,000 ph/MeV, attenuation > 20 m (very uniform) | ~10,000 ph/MeV, ~2.5 m |
+| timing | 5 ns decay | 2.1 ns |
+| mechanics | risers, bubbles away from the PMTs, leak risk over the target for a top arm | any orientation |
+
+- **New point for LIQUID_PLAN:** its bars have ~10 mm acrylic walls (§7), and its toy charges only a generic 15 % for
+  the energy lost before the liquid. A 10 mm front wall alone takes ~2.5 MeV per lepton (~5 MeV per pair). The front
+  window should be 3–5 mm, held by a frame; the other walls can stay thick.
+- **Staging:** LNL two-arm test (slot 1): LAB bars as LIQUID_PLAN §5 (8 cm, 2 bars per arm, the 8 borrowed 2" PMTs,
+  thin front wall). Four arms (slot 2): decide after the prototype bar's bench test. If a bar gives ≥ 10 pe/MeV with a
+  thin front wall, buy ~30 L more LAB. Otherwise, or if the top and bottom arms are a problem for the liquid, use
+  6–8 cm PVT plates. Avoid mixing liquid and plastic between arms (separate calibrations and response models).
+- **Not done:** the Geant4 run of LIQUID_PLAN §9 (8 cm LAB behind the wall, wall-only PAIR trigger), now with the real
+  front-wall thickness.

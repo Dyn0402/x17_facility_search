@@ -1,5 +1,36 @@
 # Handoff
 
+## Back calorimeter: PMT count, energy and cosmics, the arm stack — updated 2026-12-09 (dylan-MS-7C84)
+
+**Resume:** recorded in `trigger_scint/TRIGGER_OPTIONS.md` §8.8; Dylan will follow up on the liquids.
+
+**Goal:** three questions from Dylan: how many PMTs on a 70 × 60 × 2 cm plate (and the cost); how to make the best
+energy measurement, given the new ATOMKI lifetime paper (arXiv:2612.11335) that separates cosmics by energy; and
+whether the SiPM wall + a thin liquid layer could be the trigger/timing layer with thick plastic behind.
+
+**Done:**
+- §8.8.1: 2 PMTs (one per end) fix the light propagation (27 % → 11 % rms); 4 PMTs double the light, not the
+  uniformity. Four arms with fast 2": ~€24k / ~€40k / ~€87k for 1 / 2 / 4 PMTs (the 4-PMT case needs a 2nd V1730S).
+- §8.8.2: cosmic E_sum vs plate thickness from the LNL Geant4 tables: 5 cm (Geant4) cosmics median 26 MeV, ~1.4 % in
+  13–17 MeV; scaled 8 cm median 40 MeV, ~0. 2 cm: no separation. ATOMKI's 8 cm EJ-200 blocks give their 32 MeV peak.
+- §8.8.3: stack MM → SiPM wall → 6–8 cm calorimeter directly behind; no thin liquid layer (it would stop the median
+  lepton). LAB bars need a 3–5 mm front wall (also in `lnl_x17/liquid/LIQUID_PLAN.md` §9b).
+- `trigger_scint/README.md` read-first line.
+
+**Next steps:**
+1. Dylan's follow-up on the liquids (lnl_x17 HANDOFF).
+2. Geant4: `--big-plastic 75 75 8` cosmics + X17 to replace the thickness scaling; the LIQUID_PLAN §9 LAB run with
+   the real front wall.
+3. If the 70 × 60 plate or 6–8 cm plates become a plan: add them as options on the budget page (`budget/items.py`).
+
+**Gotchas:** the 6 and 8 cm rows scale the muon deposit only (X17 kept at 5 cm); the thin-layer energy losses are
+range estimates; toy pe/MeV are ~1.5–2× optimistic.
+
+**Key files & commands:**
+- `trigger_scint/plate_readout_7060.py` — light toy + cost, 1/2/4 PMTs (~10 min)
+- `LNL_SEL=<sel_v3 dir> python lnl/sim/cosmic_esum_thickness.py` — cosmic vs X17 E_sum; tables via `lnl/sim/fetch_sel.sh`
+
+
 ## n_TOF return: flash-proof MM readout — updated 2026-12-03 (dylan-MS-7C84)
 
 **Resume:** readout spitball recorded (`ntof/READOUT_FLASH.md`); next = is the chamber live µs after the flash?
