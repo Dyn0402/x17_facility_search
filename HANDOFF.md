@@ -1,5 +1,23 @@
 # Handoff
 
+## Geant4 of the calorimeter cell (run R12) is on condor — updated 2026-12-09 16:50 (dylan-MS-7C84)
+
+**Resume:** read the top entry of `~/PycharmProjects/lnl_x17/HANDOFF.md`. The work lives in that repo
+(`liquid/CELL_DESIGN.md`, `liquid/sim/`); this repo only supplies the fit code (`lnl/target/shapes/shapes_nd.py`).
+
+**Goal:** the Geant4 follow-up of `trigger_scint/SCINT_OPTIONS.md` §10 item 3, for four arms (Dylan, 9 Dec).
+
+**Done:** MX17_Full_Geant branch `lnl_cell` (`--cal-cell`, `--cal-walls`, `--cal-ribs`, `--cal-split`, `--plastic-gap`),
+binary `…/x17_lnl/MX17_Full_Geant/bin/mx17_full_sim_cell_4a72e69`. Run R12 submitted 9 Dec 14:55: 11,910 jobs, clusters
+4829812–4829835, output `/eos/experiment/ntof/data/x17/lnl/R12/`. Geometries: LAB cell with a 4 mm window on 5 ribs,
+bare PVT plate, LAB cell with a 2 mm window on 14 ribs; each 8 cm, scored as 5 + 3 cm.
+
+**First number (200 k X17 per geometry, not a reach yet):** the median E_sum is 8.7 MeV behind the 4 mm acrylic window
+and 11.3 MeV in the bare PVT plate. `SCINT_OPTIONS.md` Table 4 (the scaling estimate) gave the 4 mm window a cost of
+12 % in beam days; the Geant4 fit will replace that number.
+
+**Next:** the fit (`lnl_x17/liquid/sim/cell_nd.py`), then a dated Geant4 section in `trigger_scint/SCINT_OPTIONS.md`.
+
 ## Scintillator options behind the wall: performance against cost — updated 2026-12-09 (dylan-MS-7C84)
 
 **Resume:** read `trigger_scint/SCINT_OPTIONS.md` §0; the next real step is the Geant4 run of its §10 item 3.
