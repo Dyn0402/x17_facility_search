@@ -18,6 +18,7 @@ carried over to every other facility with two scaled models, and the rest are el
 | **`SOURCES.md`** | **The sources ledger: every number, its value, where it is used, the source with quote/table location, confidence (verified / search / literature / estimate), and what is open** |
 | `dashboard.py` | The site dashboard's data: crude X17/day on the n_TOF capsule, map sites, effort level, links, next step, log -> `out/dashboard.csv` and the site's `data/facilities-survey.json`. **Keep its `EXTRA`/`LOG` current as facilities are studied** |
 | `dashboard_map.py` | One-off: Natural Earth 1:110m -> the site's pre-projected `data/world-map.json` |
+| `P2_NEUTRON_REQUEST.md` | 2026-12-09: the ranked ~1 MeV / 10^11 neutron-source list emailed to the P2 experiment (MESA) |
 | `refs/` | Local copies of the key papers (list in `SOURCES.md`) |
 
 ```bash
