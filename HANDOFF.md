@@ -1,6 +1,6 @@
 # Handoff
 
-## Geant4 of the calorimeter cell (run R12) is on condor — updated 2026-12-09 16:50 (dylan-MS-7C84)
+## Geant4 of the calorimeter cell (run R12) is on condor — updated 2026-12-09 (dylan-MS-7C84)
 
 **Resume:** read the top entry of `~/PycharmProjects/lnl_x17/HANDOFF.md`. The work lives in that repo
 (`liquid/CELL_DESIGN.md`, `liquid/sim/`); this repo only supplies the fit code (`lnl/target/shapes/shapes_nd.py`).
@@ -15,6 +15,8 @@ bare PVT plate, LAB cell with a 2 mm window on 14 ribs; each 8 cm, scored as 5 +
 **First number (200 k X17 per geometry, not a reach yet):** the median E_sum is 8.7 MeV behind the 4 mm acrylic window
 and 11.3 MeV in the bare PVT plate. `SCINT_OPTIONS.md` Table 4 (the scaling estimate) gave the 4 mm window a cost of
 12 % in beam days; the Geant4 fit will replace that number.
+
+**State on 9 Dec 22:01:** 3,046 of 11,910 jobs ended, no failure; expected to finish in the morning of 10 Dec.
 
 **Next:** the fit (`lnl_x17/liquid/sim/cell_nd.py`), then a dated Geant4 section in `trigger_scint/SCINT_OPTIONS.md`.
 

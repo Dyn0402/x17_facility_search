@@ -43,6 +43,10 @@ Branches of MX17_Full_Geant used here:
 - **`soft`**, from `nfs` (2026-10-20): `--beam-particle gamma`, `submit_nfs.py --spectrum`, log-flat soft gun spectra;
   the broad-band runs N5 (n) / G5, G6 (γ) re-weighted to FRM II MEDAPP and Birmingham. Status: `survey/soft_sim/README.md`.
   lxplus clone: `…/work/git/x17_nfs/` (now on `bham`), binary `bin/mx17_full_sim_soft_8f96537`.
+- **`lnl_cell`**, from `lnl_twoarm` (2026-12-09): one calorimeter cell per arm right behind the SiPM wall: `--cal-cell U V DEPTH`
+  (LAB in a cast-acrylic box), `--cal-walls WIN BACK SIDE`, `--cal-ribs N MM`, `--cal-split CM` (front and rear part scored
+  separately: two depths from one run), `--plastic-gap CM`. Run R12. Status: `~/PycharmProjects/lnl_x17/liquid/CELL_DESIGN.md` §11.
+  lxplus clone `…/work/git/x17_lnl/MX17_Full_Geant_twoarm` (now on `lnl_cell`), binary `bin/mx17_full_sim_cell_4a72e69`.
 
 When this repo changes the simulation, the change goes in MX17_Full_Geant. Only copies
 of the lxplus drivers live here (`ill/sim/lxplus/`, `trigger_scint/sim/lxplus/`).
