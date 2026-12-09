@@ -92,6 +92,11 @@ Use these for orientation only. The Geant repos above are authoritative.
 - Reach is quoted as X17/IPC(M1) at 3σ per 50-day ILL cycle, Asimov/Fisher.
   The facility dashboards instead headline **days of beam to the ATOMKI strength** (3σ, statistics only,
   days = 50 × (ρ₅₀ / 1.5×10⁻³)²) and quote the reach for a 2-week run, ρ₅₀ × √(50/14).
+- **X17 lifetime (since 2026-12-09)**: τ = 4.9 ± 1.2 ps (ATOMKI ⁴He, arXiv:2612.11335; one preprint, and their
+  preliminary ⁸Be slides gave 26 ± 9 ps). cτ = 1.47 mm; mean decay length βγcτ = 1.0 mm at 20.5 MeV (⁴He), 0.6 mm at
+  18.15 MeV (⁸Be). Every new X17 signal sample and estimate includes it: baseline 4.9 ps with the prompt case (τ = 0)
+  next to it, scans at 0, 2, 4.9, 10, 26 ps. Production rates do not change, only where the X17 decays.
+  Plan and the generator change (`--x17-tau`): `~/PycharmProjects/lnl_x17/lifetime/X17_LIFETIME_PLAN.md`.
 - **⁸Be (LNL, `lnl/`)**:
   - Q(⁷Li(p,γ)) = 17.2551 MeV, so E\* = Q + (7/8)·E_p.
   - 1⁺ resonances at E_p = 441.4 keV (17.64 MeV, Γ_lab 12.2 keV, σ 5.9 mb) and
