@@ -21,6 +21,13 @@ marked **(ask)** could not be found publicly and has to come from LNL.
 the second half of 2027. Plan: both arms on cosmics by 14 May, installation from 14 Jun, beam ~5–14 Jul (lnl_x17
 `slot1_feasibility/PLAN.md` §5).
 
+**2026-12-10: the X17 lifetime helps LNL a lot.** If τ = 4.9 ps (ATOMKI, arXiv:2612.11335), the built Cu hemisphere needs
+32 days to a 3σ signal at R(ATOMKI) instead of 267 days for a prompt decay (Geant4 runs TAU1, same seeds at every τ). The
+arms see the 300 µm Cu wall edge-on, so prompt leptons cross up to ~5 mm of Cu, and the X17 that decay beyond the wall keep
+their energy and angle. The Al ogive gains less (32 → 23 days). The proposal's numbers (prompt) are therefore
+conservative. With the hemisphere, the peak shape also separates 4.9 ps from a prompt decay at 3σ in ~80 live days.
+lnl_x17 `lifetime/X17_LIFETIME_PLAN.md` §6.1 and §7.1.
+
 **2026-12-09: the proposal will be submitted.** Gigi Cosentino (INFN LNS) wrote for the INFN co-proponents that they
 decided to submit. They expect to find the digitizers among INFN groups and the PMTs, HV and cables somehow; the DREAM
 loan agreement needs the LNL director's signature. Pierfrancesco is ill, so Dylan submits by 10 Dec, 23:59 CET. lnl_x17

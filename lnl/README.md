@@ -7,7 +7,15 @@ like, and how far would we get before any Geant4?
 
 **Machine-future risk (2026-11-09):** the LNL director raised replacing AN2000 and CN with one machine (Feb 2026 user meeting). See [`NOTE_CN_AN2000_REPLACEMENT.md`](NOTE_CN_AN2000_REPLACEMENT.md).
 
-## Read this first (2026-11-27, latest): the request is 8 CN beam days of 18 h of beam
+## Read this first (2026-12-10, latest): the X17 lifetime makes the built hemisphere much better
+
+- If the X17 lives τ = 4.9 ps (ATOMKI, arXiv:2612.11335), the built Cu hemisphere reaches a 3σ signal at R(ATOMKI) in 32
+  days instead of 267 days for a prompt decay (lnl_x17 Geant4 runs TAU1, reference row, same seeds at every τ). The Al ogive
+  goes from 32 to 23 days. The proposal's numbers assume a prompt decay, so they are conservative. The hemisphere's peak
+  shape could also separate 4.9 ps from a prompt decay at 3σ in ~80 live days. Details: lnl_x17
+  `lifetime/X17_LIFETIME_PLAN.md` §6.1 and §7.1, [`FACILITY.md`](FACILITY.md).
+
+## Read this first (2026-11-27): the request is 8 CN beam days of 18 h of beam
 
 - The CN runs 24/24 including weekends (Pierfrancesco, 26 Nov). A beam day is counted as 18 h of CN beam. The 8 beam days
   give 106 h at 1.10 MeV with the two arms opposite: 2.8 × R(ATOMKI) expected (3.6 × with the liquid as at n_TOF, 4.8 ×
