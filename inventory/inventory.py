@@ -31,7 +31,7 @@ from __future__ import annotations
 import json
 from pathlib import Path
 
-UPDATED = "2026-12-07"
+UPDATED = "2026-12-10"
 HERE = Path(__file__).resolve().parent
 
 CATS = dict(mm="Micromegas", readout="Micromegas readout", scint="Scintillators", trigger="Trigger logic and cables",
@@ -131,11 +131,21 @@ ASSETS = [
          owner="(ask) INFN Roma (Cisbani / De Angelis built the Micromegas supports, Jun 2026)", where="CERN n_TOF EAR2 (ask: still assembled?)", cond="good",
          avail="lend", contact="Pierfrancesco",
          note="Held the four arms around the vertical EAR2 beam, windows at ±204 mm (photos 2–22 Jul 2026; lnl_x17 mechanics/CAD_INVENTORY.md). Outer size ~0.8 m, "
-              "estimated from photos; no CAD in hand (the 30 Mar 2026 WeTransfer 'x17-x4' STEP expired). Baseline stand of the LNL two-arm test (Dylan, 7 Dec 2026)."),
-    dict(id="ls_holders", name="Liquid-cell holders, Bosch 30 × 30 profile (600/800/200 mm members)", qty="4", cat="site",
-         owner="MX17 collaboration (ask: ordered through CERN on New Ingenia offer OC26-0450, CHF 1,638)", where="CERN n_TOF EAR2", cond="good", avail="ours",
-         contact="Dylan / Stephan (CEA)",
-         note="Built 29–30 Jun 2026 at the CERN workshop for the four 45 × 45 cm liquid cans (photo 17 Jul: 63 cm wide). The profile can be recut for the LNL liquid-bar holders."),
+              "estimated from photos. Pierfrancesco's STEP of the four arms came on 10 Dec 2026 (lnl_x17 CAD_INVENTORY.md §2.1): the box of SiPM wall planes is 650 mm along the beam and 690 × 690 mm across, but the outer frame is not in it (only two 55 mm corner posts). Baseline stand of the LNL two-arm test (Dylan, 7 Dec 2026)."),
+    dict(id="ls_holders", name="Liquid-cell and plastic holders: Stephan's Bosch 30 × 30 profile and fittings (New Ingenia order OC26-0450)",
+         qty="23.2 m of profile in 42 cut pieces + 150 brackets + 10 sets of 4 fixing brackets (as ordered)", cat="site",
+         owner="MX17 collaboration (ask: Stephan (CEA) ordered it, Riccardo Mucciola placed the order through CERN, CHF 1,637.55)",
+         where="CERN n_TOF EAR2, built into the holders (ask: still assembled? how much was left over?)", cond="good", avail="ours",
+         contact="Stephan (CEA) / Riccardo (CERN)",
+         note="What was ordered (offer OC26-0450, New Ingenia, Delémont, 22 Jun 2026, updated 24 Jun; copy in EOS x17/cad/quotes/): "
+              "Bosch Rexroth strut profile 30 × 30 (3 842 990 720), cut and machined to length: 8 × 800 mm, 16 × 600 mm, 16 × 200 mm, "
+              "2 × 2000 mm (23.2 m). Brackets 30 × 30 8/8 set (3 842 523 528): 50 + 60 = 110. Brackets R28 × 28 × 38 8-10 set "
+              "(3 842 515 547): 40. Fixing brackets M6 P60-30 (3 842 537 862): 10 sets of 4, with screws. Stephan's request also had "
+              "60 M6 rectangular nuts (3 842 501 753); the offer has a second line of 60 brackets 3 842 523 528 in their place, so "
+              "whether nuts came is (ask). Delivered to CERN for 29 Jun 2026. Stephan and Timoté (CEA) built the holders of the liquid "
+              "cans and plastics from it at the CERN workshop on 29–30 Jun 2026, with no drawing (photo 17 Jul: a holder 63 cm wide). "
+              "No CAD exists (mail searched 10 Dec 2026). For LNL: the profile and fittings can be taken apart and recut for the "
+              "stand base and the liquid/plastic holders (lnl_x17 correspondence/2026-06-22_aune_bosch_order.md)."),
     # --- Target
     dict(id="cu_hemi", name="Cu hemisphere target holder (beam-line end)", qty="1", cat="target", owner="INFN LNL", where="LNL",
          cond="good", avail="lend", contact="Pierfrancesco", budget="chamber",
