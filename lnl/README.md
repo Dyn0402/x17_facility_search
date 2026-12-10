@@ -7,7 +7,13 @@ like, and how far would we get before any Geant4?
 
 **Machine-future risk (2026-11-09):** the LNL director raised replacing AN2000 and CN with one machine (Feb 2026 user meeting). See [`NOTE_CN_AN2000_REPLACEMENT.md`](NOTE_CN_AN2000_REPLACEMENT.md).
 
-## Read this first (2026-12-10, latest): the X17 lifetime makes the built hemisphere much better
+## Read this first (2026-12-10, latest): the proposal is submitted
+
+- Dylan submitted the slot-1 proposal to the January 2027 LNL PAC on 10 Dec: Indico abstract #34, 9 CN beam days.
+  Pierfrancesco is ill and could not submit; the form carries a note that Dylan submits for him. lnl_x17
+  `correspondence/2026-12-10_indico_submission.md`.
+
+## Read this first (2026-12-10): the X17 lifetime makes the built hemisphere much better
 
 - If the X17 lives τ = 4.9 ps (ATOMKI, arXiv:2612.11335), the built Cu hemisphere reaches a 3σ signal at R(ATOMKI) in 32
   days instead of 267 days for a prompt decay (lnl_x17 Geant4 runs TAU1, reference row, same seeds at every τ). The Al ogive

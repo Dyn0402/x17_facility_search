@@ -456,9 +456,13 @@ EXTRA['lnl_cn']['updated'] = '2026-12-03'
 EXTRA['lnl_cn']['next'] = ('SUBMIT (9 Dec): the INFN co-proponents decided to submit (Gigi Cosentino). Digitizers from INFN groups, PMTs/HV/cables to be sourced, '
                            'DREAM loan to be signed by the LNL director (all unconfirmed). Pierfrancesco is ill, so Dylan submits by 10 Dec 23:59 CET. ') + EXTRA['lnl_cn']['next']
 EXTRA['lnl_cn']['updated'] = '2026-12-09'
+# 2026-12-10: submitted (lnl_x17 correspondence/2026-12-10_indico_submission.md).
+EXTRA['lnl_cn']['next'] = ('SUBMITTED (10 Dec): Indico abstract #34 for the Jan 2027 PAC (25-29 Jan), 9 CN beam days; Dylan submitted for Pierfrancesco, who is ill. ') + EXTRA['lnl_cn']['next']
+EXTRA['lnl_cn']['updated'] = '2026-12-10'
 
 # A dated log for the page; newest first.
 LOG = [
+    ('2026-12-10', 'LNL slot 1: the proposal is submitted to the January 2027 LNL PAC (Indico abstract #34, 15 authors, 9 CN beam days). Dylan submitted it for Pierfrancesco, who is ill and could not; a note on the form says so (lnl_x17 correspondence/2026-12-10_indico_submission.md).', 'lnl_cn'),
     ('2026-12-10', 'LNL slot 1, X17 lifetime (runs TAU1/TAU2): at the ATOMKI τ = 4.9 ps the built Cu hemisphere reaches 3σ in 32 days instead of 267 days for a prompt decay; the Al ogive 23 instead of 32. The proposal numbers (prompt) are conservative. The hemisphere could also separate 4.9 ps from prompt at 3σ in ~80 live days (lnl_x17 lifetime/X17_LIFETIME_PLAN.md §6.1, §7.1).', 'lnl_cn'),
     ('2026-12-10', 'LNL slot 1: the proposal is final. Every co-proponent has answered or signed off; Mengoni gave his affiliation (Bologna University and INFN) on 10 Dec. The deadline moved to 15 Dec 2026, 23:59 CET. Dylan submits on Indico for Pierfrancesco, who is ill.', 'lnl_cn'),
     ('2026-12-09', 'LNL slot 1: the INFN co-proponents decided to submit the proposal (Gigi Cosentino, 9 Dec). They expect to find the digitizers among INFN groups and the PMTs, HV and cables somehow; the DREAM loan agreement needs the LNL director to sign. Pierfrancesco is ill, so Dylan submits by 10 Dec, 23:59 CET.', 'lnl_cn'),

@@ -28,6 +28,11 @@ their energy and angle. The Al ogive gains less (32 → 23 days). The proposal's
 conservative. With the hemisphere, the peak shape also separates 4.9 ps from a prompt decay at 3σ in ~80 live days.
 lnl_x17 `lifetime/X17_LIFETIME_PLAN.md` §6.1 and §7.1.
 
+**2026-12-10: the proposal is submitted.** Dylan submitted it on Indico (event 50487) as abstract #34, for the January
+2027 PAC: 15 authors, 9 CN beam days, the abstract and proposal PDFs. Pierfrancesco is ill and could not submit, so a
+note on the form says that Dylan submits for him; he stays spokesperson and GLIMOS. lnl_x17
+`correspondence/2026-12-10_indico_submission.md`.
+
 **2026-12-09: the proposal will be submitted.** Gigi Cosentino (INFN LNS) wrote for the INFN co-proponents that they
 decided to submit. They expect to find the digitizers among INFN groups and the PMTs, HV and cables somehow; the DREAM
 loan agreement needs the LNL director's signature. Pierfrancesco is ill, so Dylan submits by 10 Dec, 23:59 CET. lnl_x17
