@@ -99,7 +99,7 @@ Numbers from LNL's own beam sheet (`refs/LNL_Beams_AN2000_CN.txt`, linked from t
   and CN/AN2000. In the 2025 cycle the call deadline was **3 Sept 2025**, the PAC met
   **8–10 Oct 2025**, and it allocated **Oct 2025 – Jul 2026**. The PAC page says the next
   meeting is "in fall 2026". **The current call (call page and call text re-read 2026-11-13):**
-  - deadline **10 Dec 2026, 23:59 CET**; PAC meets **25–29 Jan 2027**;
+  - deadline **15 Dec 2026, 23:59 CET** (moved from 10 Dec, Indico event page, seen 9 Dec); PAC meets **25–29 Jan 2027**;
   - it selects experiments for the Tandem-ALPI-PIAVE complex (**only the +20 AGATA line** this time) and for
     **CN and AN2000**; "a limited number of pulsed-beam days" at the CN in selected periods (contact the
     Accelerator Division before planning shifts);

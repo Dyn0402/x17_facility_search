@@ -387,7 +387,7 @@ EXTRA['lnl_cn']['next'] = 'Note: in Feb 2026 the LNL director raised replacing A
 
 # Beam-time calls (PACs), checked 2026-11-13; the full list is on the funding page's Timeline tab (funding/schemes.py BEAM).
 _FUND = ('Beam-time calls (all facilities)', 'funding.html#tl')
-for _k, _t in (('lnl_cn', 'BEAM TIME: LNL PAC call open, proposals by 10 Dec 2026 (PAC 25-29 Jan 2027; CN and AN2000 accepted; next call probably ~a year later). '),
+for _k, _t in (('lnl_cn', 'BEAM TIME: LNL PAC call open, proposals by 15 Dec 2026 (moved from 10 Dec) (PAC 25-29 Jan 2027; CN and AN2000 accepted; next call probably ~a year later). '),
                ('birmingham', 'BEAM TIME: no PAC; direct request to the facility (energy@contacts.bham.ac.uk); beam paid by the NNUF access scheme (UK applicant; next round not announced). '),
                ('ganil_nfs', 'Beam time: GANIL PAC once a year (2 Oct 2026 closed, PAC 23-24 Nov 2026); next ~1 Oct 2027. '),
                ('ill_pf1b', 'Beam time: ILL rounds mid-Feb (expected 2027) and 15 Sep; EBTA yearly from 2027. '),
@@ -459,6 +459,7 @@ EXTRA['lnl_cn']['updated'] = '2026-12-09'
 
 # A dated log for the page; newest first.
 LOG = [
+    ('2026-12-10', 'LNL slot 1: the proposal is final. Every co-proponent has answered or signed off; Mengoni gave his affiliation (Bologna University and INFN) on 10 Dec. The deadline moved to 15 Dec 2026, 23:59 CET. Dylan submits on Indico for Pierfrancesco, who is ill.', 'lnl_cn'),
     ('2026-12-09', 'LNL slot 1: the INFN co-proponents decided to submit the proposal (Gigi Cosentino, 9 Dec). They expect to find the digitizers among INFN groups and the PMTs, HV and cables somehow; the DREAM loan agreement needs the LNL director to sign. Pierfrancesco is ill, so Dylan submits by 10 Dec, 23:59 CET.', 'lnl_cn'),
     ('2026-12-03', 'LNL slot 1: Pierfrancesco reviewed the proposal. The request is now 9 beam days, one for the energy calibration of the accelerator; the 5.9 beam days at 1.10 MeV and the reach are unchanged. Cosmic rays are measured for a week in his laboratory before the beam time, using no beam time. H2+ at 0.883 MV is possible but at the limit of the CN; a one-day test on the 15 deg line is planned (lnl_x17 correspondence/2026-12-03_mastinu_proposal_review/).', 'lnl_cn'),
     ('2026-11-27', 'LNL slot 1: a beam day is now simply 18 h of CN beam (Dylan; was 24 h at 80 % = 19.2 h). The 8 beam days are 144 h; 106 h (5.9 beam days) at 1.10 MeV with the arms opposite give 2.8 x R(ATOMKI) (3.6 / 4.8 x as at n_TOF / no liquid), 260 beam days to 3 sigma. The proposal body may take 5 pages (LNL submission page), so the figures are full width and the references a standard list.', 'lnl_cn'),
