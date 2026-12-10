@@ -128,20 +128,20 @@ ASSETS = [
               "docs/network_upgrade_10g/). Dylan brings it to LNL with his switch."),
     # --- Site and mechanics
     dict(id="ntof_frame", name="n_TOF arm frame: aluminium profile box with four arm slots, black chamber and wall brackets", qty="1", cat="site",
-         owner="(ask) INFN Roma (Cisbani / De Angelis built the Micromegas supports, Jun 2026)", where="CERN n_TOF EAR2 (ask: still assembled?)", cond="good",
+         owner="(ask) INFN Roma (Cisbani / De Angelis built the Micromegas supports, Jun 2026)", where="CERN n_TOF EAR2; working assumption (Dylan, 10 Dec 2026): still assembled with its 4 SiPM wall planes, and it comes to LNL as it is", cond="good",
          avail="lend", contact="Pierfrancesco",
          note="Held the four arms around the vertical EAR2 beam, windows at ±204 mm (photos 2–22 Jul 2026; lnl_x17 mechanics/CAD_INVENTORY.md). "
               "Pierfrancesco's STEP of the four arms came on 10 Dec 2026 (lnl_x17 CAD_INVENTORY.md §2.1, 3D view on Dylan's notes site). It gives the frame: four corner "
               "posts of 55 × 55 mm profile, 679 mm over, 783 mm long (475 mm upstream to 308 mm downstream of the target at n_TOF's orientation), in the corners "
               "between the four SiPM wall planes (each 620 mm along the beam, 569 mm across, 312–342 mm from the beam). The file has one square post; Dylan "
-              "remembers square corners, so lnl_x17 puts it at all four. The end squares are not in the file (ask). Our photo estimate before the CAD was a 0.8 m "
+              "remembers square corners, so lnl_x17 puts it at all four. The end squares are not in the file, but the frame has them: all its profiles were joined with L brackets at the corners (Dylan, 10 Dec 2026; their profile size is to ask). Our photo estimate before the CAD was a 0.8 m "
               "cube of ~40 mm profile, which was too large. Passive mechanics (plates, bar frames, brackets, posts; 40.6 kg Al) as one table: lnl_x17 "
               "mechanics/ntof_mechanics.json; in Geant4 as MX17_Full_Geant --mechanics. For the LNL stand on its side (lnl_x17 mechanics/STAND_REUSE.md) the "
-              "liquid's PMTs clear the posts with the liquid where planned."),
+              "liquid's PMTs clear the posts with the liquid where planned; the frame is used as it is, its long end downstream, on two new trestles."),
     dict(id="ls_holders", name="Liquid-cell and plastic holders: Stephan's Bosch 30 × 30 profile and fittings (New Ingenia order OC26-0450)",
          qty="23.2 m of profile in 42 cut pieces + 150 brackets + 10 sets of 4 fixing brackets (as ordered)", cat="site",
          owner="MX17 collaboration (ask: Stephan (CEA) ordered it, Riccardo Mucciola placed the order through CERN, CHF 1,637.55)",
-         where="(ask) unknown; probably taken apart after the July 2026 run (Dylan, 10 Dec 2026)", cond="good", avail="ours",
+         where="(ask) unknown; probably taken apart after the July 2026 run (Dylan, 10 Dec 2026). Working assumption (Dylan, 10 Dec 2026): all of it is there and comes to LNL", cond="good", avail="ours",
          contact="Stephan (CEA) / Riccardo (CERN)",
          note="What was ordered (offer OC26-0450, New Ingenia, Delémont, 22 Jun 2026, updated 24 Jun; copy in EOS x17/cad/quotes/): "
               "Bosch Rexroth strut profile 30 × 30 (3 842 990 720), cut and machined to length: 8 × 800 mm, 16 × 600 mm, 16 × 200 mm, "
