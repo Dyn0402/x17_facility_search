@@ -603,7 +603,7 @@ for these reasons:
 4. It moves the calorimeter out by ~5 cm (a wider plate for the same cone) and adds a second set of PMTs and HV.
 
 **Recommended stack per arm:** Micromegas → SiPM wall, all 20 bars (trigger leg and timing, 3 mm, ~0.6 MeV lost) →
-a 6–8 cm calorimeter directly behind it, covering the cone (~58–60 cm in the n_TOF frame), in 2–3 bars read at both
+a 6–8 cm calorimeter directly behind it, covering the cone (55 cm in the n_TOF frame, whose corner posts the PMTs clear (from its CAD, 10 Dec 2026); 58–60 cm with our earlier photo estimate), in 2–3 bars read at both
 ends (energy, cosmic separation, SINGLE trigger) → optionally a top veto panel.
 
 The calorimeter can be liquid or plastic:
