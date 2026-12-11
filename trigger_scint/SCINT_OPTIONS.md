@@ -11,6 +11,18 @@ run T1, the cosmic muons are straight lines, the γ rates come from the toy of �
 of LNL (18.15 MeV pairs, the γ₁ pairs at 15.1 MeV). Code: `scint_options.py`. Outputs: `out/scint_options*.csv` and
 `out/figures/scint_options.png`.
 
+**Update 11 Dec 2026: Geant4 (run R12) replaces the estimate, and the conclusion on LAB against PVT changes.** The
+run simulated four arms with three calorimeters: a LAB cell with a 4 mm window on 5 ribs, a LAB cell with a 2 mm window
+on 14 ribs, and a bare PVT plate, each read at 5 and 8 cm (`lnl_x17/liquid/CELL_DESIGN.md` §11). The beam days to 3σ at
+1 µA, four arms, are 19 for a 5 cm or 8 cm PVT plate, 27.5 to 31 for an 8 cm LAB cell, and about 37 for a 5 cm LAB
+cell. The PVT plate therefore needs ×1.4 to ×2 fewer days than the LAB cells. The estimate below said "within 7 %"
+because it took the energy lost in the window at normal incidence. In Geant4 the window and ribs take about 2.7 MeV of
+the pair's energy, three times more, since the leptons cross the window at an angle. Point 5 of the summary and
+the recommendation are superseded. **The baseline (Dylan, 11 Dec) is one 58 × 58 × 5 cm calorimeter per arm: either a
+LAB cell from the 70 L (about €9k for four arms) or a PVT plate (about €15k, €28k at TNE's raw-plate price).** The TNE
+quote decides, and we prefer the PVT plate unless that quote is near the top of its range. The rest of this note
+(depth, coverage, cosmics, γ background, costs) still stands.
+
 ## 0. Summary
 
 1. **The scintillator behind the wall has one job that changes the reach: measuring the energy sum.** The PAIR trigger
@@ -31,7 +43,7 @@ of LNL (18.15 MeV pairs, the γ₁ pairs at 15.1 MeV). Code: `scint_options.py`.
 4. **At LNL the γ background does not overwhelm a thick calorimeter, as long as the calorimeter stays out of the PAIR
    trigger.** The 478 keV line gives 0.3 to 0.5 MHz of pulses per arm, all below 0.31 MeV. The ⁸Be photons give
    about 100 Hz per arm above 1 MeV (§6).
-5. **The liquid is worth the plastic that it replaces.** Any option with ≥ 5 cm of LAB or of PVT gives the same beam
+5. *(Superseded 11 Dec by Geant4, see the update above: the PVT plate needs ×1.4–2 fewer days.)* **The liquid is worth the plastic that it replaces.** Any option with ≥ 5 cm of LAB or of PVT gives the same beam
    days within 7 %. A LAB cell costs €2k to €10k less than a PVT plate for two arms, and €6k to €22k less for four arms.
    The range comes from the price of the raw plates, which is not yet quoted (§7).
 6. **The 70 L are enough for four arms at 5 cm, or for two arms at 8 cm** (§9).
@@ -66,7 +78,7 @@ vertical pair). Centre and right: the cost of the stack for two and for four arm
 vertical tick: the central value with raw plates at the TNE price). Blue is liquid, orange is plastic, grey is the
 budgeted baseline.*
 
-**Recommendation.**
+**Recommendation** *(of 9 Dec, superseded on 11 Dec by the update at the top: the baseline is a 5 cm LAB cell or a 5 cm PVT plate per arm, decided by the TNE quote).*
 1. **Slot 1 (two arms): one LAB cell per arm, about 58 × 58 × 8 cm, with a 3 to 4 mm window held by ribs, and the 8
    borrowed 2" tubes (two per end).** This costs about €5k and uses 54 L. It needs about 3.8 times fewer beam days
    than the four small plastics per arm that the budget now assumes. It replaces the "2 bars per arm" of the plan of 4
@@ -460,7 +472,7 @@ and 5 g of bis-MSB (€75 to €145) is enough for more than 1,000 L.
    the photoelectrons per MeV with two tubes and with one tube per end, the position response, and the tightness under
    the full liquid height for some weeks.
 2. **The TNE raw-plate quote** (Gervino). It decides between the liquid and the plates for slot 2 (§7.2).
-3. **One Geant4 run** to replace this estimate (MX17_Full_Geant, lxplus): the LNL two-arm geometry with (a) a 58 × 58 ×
+3. *(Done 11 Dec: run R12, `lnl_x17/liquid/CELL_DESIGN.md` §11.)* **One Geant4 run** to replace this estimate (MX17_Full_Geant, lxplus): the LNL two-arm geometry with (a) a 58 × 58 ×
    8 cm LAB cell behind a 3 mm acrylic window, (b) the same at 5 cm, (c) a 5 cm PVT plate; X17, the 18.15 and 15.1 MeV
    pairs, the ⁸Be photons and the L15 cosmics; wall-only PAIR trigger. It answers what this note cannot: the cosmic
    events that are not through-going muons, the value of the resolution in the reach fit, and the absolute days.
