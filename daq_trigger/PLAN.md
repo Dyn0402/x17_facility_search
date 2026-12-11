@@ -562,14 +562,14 @@ and a demo DT5495. Decide B or C after T5. Buy the remaining digitizers after th
 
 | failure | effect | contingency |
 |---|---|---|
-| CERN no longer rents N1081Bs; no budget for 6 | — | C (1 N1081B + DT5495), or B with 5 (M6's jobs into spare sections) |
+| CERN no longer rents N1081Bs; no budget for 6 | — | C (1 N1081B + DT5495), or B with 5 (M6's jobs into spare sections); or a CAEN V2495 lent by LNGS (Carlo Gustavino, 11 Dec 2026: the VME sibling of the DT5495, needs discriminators in front; `lnl_x17/daq/APV25_VS_DREAM.md` §3) |
 | an N1081B wedges mid-run | trigger stops, or that function does | §7.4 auto-cycle; spare sections on M6; SSH reboot if CAEN allows |
 | an N1081B input dies (n_TOF M2 D1) | one leg dead | re-patch to a spare section; the scripts address sections by role, not by fixed number |
 | SCALER ÷P fails T1 | no hardware prescale | prescale in the N93B/N1145 or the DT5495 (budget options), or P = 1 at LNL ≤ 2 µA (as built) |
 | DREAM drops an event despite the busy lock | event lists shift | both timestamps on every event, Δt-sequence comparison online, re-sync offline |
 | the TCM busy line can't be made to work (wrong level, glitches, doesn't cover the watermark throttle) | lock breaks | fallback fixed busy (N93B, T from a pulser measurement at each configuration; `daq_control` refuses a run if T < τ_measured) |
 | the digitizer crashes | B: trigger continues and DREAM runs alone (MM-only data, flagged); C: trigger stops | B keeps an independent trigger; C keeps one N1081B that can make PAIR from LVDS→NIM copies |
-| CEA does not lend DREAM | no MM readout | out of scope here; the scintillator chain is DAQ-agnostic: any trigger-input readout can take TRIG |
+| CEA does not lend DREAM | no MM readout | out of scope here; the scintillator chain is DAQ-agnostic: any trigger-input readout can take TRIG. The one alternative offered so far is the JLab APV25 + MPD (Carlo Gustavino, 11 Dec 2026): ~€16k + months of integration, and its ~0.7 µs window is shorter than our 1–1.8 µs drift (`lnl_x17/daq/APV25_VS_DREAM.md`) |
 | high-rate facility (Birmingham, FRM II) | DREAM 50–85 % live, randoms | PAIR only; analog 20 ns windows (B, not C); fewer samples; split plates |
 | pulsed facility | beam gate, γ-flash | N93B beam gate (the fallback busy timer), M6 sections back to flash duties |
 | a PDU fails | no remote cycle | two PDUs; the bins still have front-panel switches; a webcam on the crates shows the touchscreens |
