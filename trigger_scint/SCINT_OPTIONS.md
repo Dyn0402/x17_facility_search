@@ -23,6 +23,14 @@ LAB cell from the 70 L (about €9k for four arms) or a PVT plate (about €15k,
 quote decides, and we prefer the PVT plate unless that quote is near the top of its range. The rest of this note
 (depth, coverage, cosmics, γ background, costs) still stands.
 
+**Update 13 Dec 2026: run R12n, at the n_TOF distance.** R12 placed the calorimeter 2.5 cm behind the SiPM container,
+about 4 cm closer than the n_TOF plastics. R12n repeats it at the n_TOF distance with a 64 × 58 cm face
+(`lnl_x17/liquid/CELL_DESIGN.md` §11d). The beam days to 3σ at 1 µA, four arms, are 22.5 for the 5 cm PVT plate, 20.8
+for the 8 cm PVT plate, 32.3 for the 8 cm LAB cell and 47.9 for the 4.5 cm LAB cell, the deepest that the 70 L allow
+with this face. The thin LAB cell keeps many cosmic muons in the E_sum window. The baseline is now a 64 × 58 × 4.5 cm
+LAB cell (about €9k for four arms) or a 64 × 58 × 5 cm PVT plate (about €16k, €30k at TNE's raw-plate price, scaled
+from the 58 × 58 cm plate). The PVT plate saves about 25 beam days.
+
 ## 0. Summary
 
 1. **The scintillator behind the wall has one job that changes the reach: measuring the energy sum.** The PAIR trigger
