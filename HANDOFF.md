@@ -1,5 +1,11 @@
 # Handoff
 
+## Thick PVT plate (size, light, PMTs) and run R12z — 2026-12-13 (dylan-MS-7C84)
+
+**Resume:** read the top entry of `~/PycharmProjects/lnl_x17/HANDOFF.md`. The work lives in that repo
+(`thick_plastics/PLATE_SIZE.md`); this repo supplies the toy (`lnl/plastic_size.py`) and the costs
+(`trigger_scint/costs.py`). `trigger_scint/SCINT_OPTIONS.md` has a 13 Dec pointer.
+
 ## Geant4 of the calorimeter cell (run R12) is on condor — updated 2026-12-09 (dylan-MS-7C84)
 
 **Resume:** read the top entry of `~/PycharmProjects/lnl_x17/HANDOFF.md`. The work lives in that repo
