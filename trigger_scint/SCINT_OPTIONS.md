@@ -31,6 +31,13 @@ with this face. The thin LAB cell keeps many cosmic muons in the E_sum window. T
 LAB cell (about €9k for four arms) or a 64 × 58 × 5 cm PVT plate (about €16k, €30k at TNE's raw-plate price, scaled
 from the 58 × 58 cm plate). The PVT plate saves about 25 beam days.
 
+**Update 13 Dec 2026: the PVT plate's size, light and PMTs** (`lnl_x17/thick_plastics/PLATE_SIZE.md`). Growing the
+64 × 58 × 5 cm plate gains at most ~14 % in beam days, most of it by 70 × 64 cm (a toy; the Geant4 size scan R12z runs
+on lxplus). A ray tracer gives no light fall-off from one end to the other and ~140 photoelectrons per MeV with one
+2-inch tube on a fish-tail at each end (65 in a pessimistic setting), with ~10 % spread across the face. The PMTs go on
+the upstream and downstream ends: on the ends facing the neighbouring arms the light guides collide. The fish-tails are
+flat 5 cm UVT acrylic, simple to make in-house or to order glued from the vendor (ask TNE).
+
 ## 0. Summary
 
 1. **The scintillator behind the wall has one job that changes the reach: measuring the energy sum.** The PAIR trigger
