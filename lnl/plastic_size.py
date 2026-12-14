@@ -18,6 +18,8 @@ plastic size and distance can be scanned without new Geant4:
     in the SiPM wall (1 % X0), must cross a read-out SiPM bar AND the plastic
     face, with kinetic energy > E_TH (fitted, stands for the ranging-out and the
     0.5 MIP thresholds);
+  NOTE 2026-12-14: T_MM was fitted to Geant4 runs with the CAD's 1.70 mm readout board. The production board is
+  0.53 mm (about 1 mm less glass-epoxy). Not refitted; T_MM is probably a little too high for the real board.
   * the two free numbers are fitted to the Geant4 pair-tag of the X17 as built
     (2 x 20 x 30 cm, 16 bars) and with big plastics (75 x 75 cm, 20 bars).
     The IPC pair-tags, the MM-level acceptance and the 125-155 deg fractions are
