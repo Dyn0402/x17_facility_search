@@ -7,6 +7,14 @@ so a simulation can be built against it. Each number carries its source and the
 conditions it was measured under. Where a number is a *model* rather than a
 measurement, it says so.
 
+## Detector description changed on 2026-12-14: what this folder still carries
+
+- The Geant4 beam-background and forced-collision runs behind `FEASIBILITY_SIM.md` §4 (MX17_Full_Geant branch `nfs`, `submit_nfs.py`, 2026-10-19 and after) were made on the 1.70 mm CAD board and the placeholder mesh (0.0067 g/cm²). The date is from the commit dates, not from a sidecar.
+- Estimates from `MX17_Geant/reports/board_2026-12-14/REPORT.md` for single electrons. Above about 4 MeV the fraction that reaches the counters changes by less than 0.01. For legs of 1.5 to 2 MeV it rises by 0.07 to 0.1. The scattering behind the production board is 0.67 to 0.72 times the old one (8 MeV: 7.6° against 11.3°). No estimate exists for this study itself, so the direction (a slightly better angle, similar rates) is an inference.
+- Ledger: `/home/dylan/PycharmProjects/nTof_x17/docs/detector_spec/CHANGES_2026-12-14.md`.
+
+- Still to do: nothing is required for the beam reference. Rerun the X17 and IPC acceptance (`nfs_fold.py` on new parts) only after a new Geant4 production on the current build.
+
 **Read this first (2026-10-19): `FEASIBILITY_SIM.md` §4** and the slides
 (https://dylan-neff.web.cern.ch/notes/ganil-nfs-x17-feasibility.html). With Geant4 beam backgrounds
 (forced-collision run), big plastics reach X17/IPC 3.3×10⁻³ using every E_n ≤ 25 MeV (×2.2 short of

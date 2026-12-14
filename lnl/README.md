@@ -7,6 +7,15 @@ like, and how far would we get before any Geant4?
 
 **Machine-future risk (2026-11-09):** the LNL director raised replacing AN2000 and CN with one machine (Feb 2026 user meeting). See [`NOTE_CN_AN2000_REPLACEMENT.md`](NOTE_CN_AN2000_REPLACEMENT.md).
 
+## Detector description changed on 2026-12-14: what this folder still carries
+
+- The Geant4 numbers here (L1 to L14 of October and November, `out/target/shapes/geant_reach.csv`, `out/plastics/calib.csv`, the reach fits) were made with MX17_Full_Geant on the 1.70 mm CAD board. The mesh is the placeholder weave for the October runs. For the later runs of `lnl_x17` (L15 to L20, R10 to R12z, TAU1) the mesh is most likely the placeholder weave too. The lxplus copy that these runs build from (`/afs/cern.ch/work/d/dneff/git/x17_lnl/MX17_Geant`) still had the placeholder weave when it was read on 2026-12-14, in a module header dated 2026-10-08.
+- The toy `plastic_size.py` carries the constant `T_MM = 0.03 X0` (and `E_TH = 5.25 MeV`). It was fitted to the Geant4 pair tags of the LNL runs with the 1.70 mm board. The production board has about 1 mm less glass-epoxy, so `T_MM` is probably too high. It is not refitted. If Highland's angle scales with the square root of the thickness and the board dominated, the scattering ratio of 0.67 to 0.72 would put `T_MM` near half its value. That is an inference, not a fit, because `T_MM` also contains the mesh, the Rohacell and the window.
+- Estimates from `MX17_Geant/reports/board_2026-12-14/REPORT.md` for single electrons. Above about 4 MeV the fraction that reaches the counters changes by less than 0.01. For legs of 1.5 to 2 MeV it rises by 0.07 to 0.1. The scattering behind the production board is 0.67 to 0.72 times the old one (8 MeV: 7.6° against 11.3°). No estimate exists for this study itself, so the direction (a slightly better angle, similar rates) is an inference.
+- Ledger: `/home/dylan/PycharmProjects/nTof_x17/docs/detector_spec/CHANGES_2026-12-14.md`.
+
+- Still to do: refit `T_MM` and `E_TH` with `python lnl/plastic_size.py` after a Geant4 calibration run on the production board, and rerun the days-to-3σ scans. Nothing is rerun.
+
 ## Read this first (2026-12-10, latest): the proposal is submitted
 
 - Dylan submitted the slot-1 proposal to the January 2027 LNL PAC on 10 Dec: Indico abstract #34, 9 CN beam days.

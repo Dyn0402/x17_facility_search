@@ -4,6 +4,14 @@ Started 2026-10-01. Can the n_TOF X17 apparatus run at the Institut
 Laue-Langevin (Grenoble), and what do our own n_TOF results and Geant4
 campaigns say it would see?
 
+## Detector description changed on 2026-12-14: what this folder still carries
+
+- The Geant4 results of this study (`FEASIBILITY_SIM.md` of 2026-10-02, the S1 pair libraries, the C1/C1w/C1g/K1 arm tables, the ILL cell runs of 2026-10-06 and 10-07) were made with MX17_Full_Geant on the 1.70 mm CAD board and the placeholder mesh (0.0067 g/cm²). The date is from the commit dates of `submit_ill.py`. The thermal contract that `ill_rates.py` carries to a cold beam comes from the n_TOF nose campaign of July, which is on the legacy board (554 µm) and a 30 µm solid steel mesh.
+- Estimates from `MX17_Geant/reports/board_2026-12-14/REPORT.md` for single electrons. Above about 4 MeV the fraction that reaches the counters changes by less than 0.01. For legs of 1.5 to 2 MeV it rises by 0.07 to 0.1. The scattering behind the production board is 0.67 to 0.72 times the old one (8 MeV: 7.6° against 11.3°). No estimate exists for this study itself, so the direction (a slightly better angle, similar rates) is an inference.
+- Ledger: `/home/dylan/PycharmProjects/nTof_x17/docs/detector_spec/CHANGES_2026-12-14.md`.
+
+- Still to do: nothing is required for the feasibility answer. If the campaign is repeated, rebuild `MX17_Full_Geant` first (it reads the new chamber from `MX17_Geant/shared`).
+
 | file | what it is |
 |---|---|
 | `FACILITY.md` | Everything found about the ILL: reactor and cycles, PF1B / FIPPS beams, proposal routes (EBTA), tritium, polarised ³He, theory context, alternatives, sources |

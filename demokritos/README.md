@@ -3,6 +3,14 @@
 Started 2026-10-19. Could the n_TOF X17 apparatus test the ATOMKI ⁴He anomaly, ³H(p,e⁺e⁻)⁴He, on the 5.5 MV
 tandem of NCSR "Demokritos"? What is the beam, what is the target, and how far would we get before any Geant4?
 
+## Detector description changed on 2026-12-14: what this folder still carries
+
+- The Geant4 results of `ESTIMATES.md` §6 (branch `demokritos` of MX17_Full_Geant, commit 4bad297, 2026-10-19) were made on the 1.70 mm CAD board and the placeholder mesh (0.0067 g/cm²). The toy is calibrated on the LNL runs, which carry the same board.
+- Estimates from `MX17_Geant/reports/board_2026-12-14/REPORT.md` for single electrons. Above about 4 MeV the fraction that reaches the counters changes by less than 0.01. For legs of 1.5 to 2 MeV it rises by 0.07 to 0.1. The scattering behind the production board is 0.67 to 0.72 times the old one (8 MeV: 7.6° against 11.3°). No estimate exists for this study itself, so the direction (a slightly better angle, similar rates) is an inference.
+- Ledger: `/home/dylan/PycharmProjects/nTof_x17/docs/detector_spec/CHANGES_2026-12-14.md`.
+
+- Still to do: nothing is required. Rerun `demokritos/sim/demok_geant.py` only on parts made with the current build.
+
 ## Read this first: Geant4 (2026-10-19, `ESTIMATES.md` §6)
 
 - **Days to 3σ at B_x(ATOMKI), 1 µA, θ × |y| fit, statistics only:**
