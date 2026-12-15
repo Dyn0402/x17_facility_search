@@ -377,7 +377,7 @@ ITEMS = [
                   opt("c320", "Board for 320 ch (every SiPM channel)", "buy", MICROCOAX_320, "guess",
                       "Not recommended: the two channels of a bar end split one end's light.")],
          presets=dict(lean="skip", self="skip", upgrade="c160"),
-         questions=["INFN: the micro-coax connector part number and the summing boards' schematic.",
+         questions=["INFN: the micro-coax connector part number (the summing boards' schematic came on 15 Dec 2026: MX17_Documentation/sipm_wall/summing_board/README.md).",
                     "Who designs and builds the board (INFN, CEA, us), and the lead time?"]),
 
     # ------------------------------------------------------------------ Scintillator DAQ

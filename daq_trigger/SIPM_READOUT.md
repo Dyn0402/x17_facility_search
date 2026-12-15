@@ -122,8 +122,10 @@ Per-bar readout needs (a).
 2. The SiPM model, gain and dark rate per channel.
 3. Which FERS units INFN used on the bench (model, how many, whose), and whether they can lend them.
 4. Their Sr-90 / cosmic results with FERS: charge per MIP, and timing if any (Laura Di Bartolomeo's thesis).
-5. The external boards: their schematic (where the summing happens, whether a per-channel output can be tapped
-   before the sum), and the micro-coax connector type, for the custom board of route (a).
+5. ~~The external boards' schematic.~~ **Received 15 Dec 2026** (Ciro Boiano): `MX17_Documentation/sipm_wall/summing_board/README.md`. Each
+   board sums 12 bar ends in 3 groups of 4 and needs +12 V and the bias. The sum is made after one transistor per bar
+   end, and no per-bar signal is brought out: for route (a) take the channels at the 2 × 4-pin headers, before the board.
+   Still open: the part number of the micro-coax connector.
 
 ---
 

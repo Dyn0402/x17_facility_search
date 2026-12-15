@@ -28,7 +28,7 @@ What exists, who owns it, where it is and whether a run may take it. Edit `inven
 
 | id | item | qty | owner | where | condition | availability | contact | note |
 |---|---|---|---|---|---|---|---|---|
-| `walls` | SiPM walls, 20 EJ-212 bars each, + summing boards | 4 | INFN (bars bought by INFN Torino) | (ask) | partial | lent on request | Pierfrancesco / G. Gervino | 16 of 20 bars read per wall at n_TOF (ganged LEMO outputs, 4 bars each). Summing boards: INFN Milano 'SiPM gamma-flash recovery' Rev.01, 12 bar-end inputs, 3 group outputs (OUT1-3), a 4th output and a TTL ENABLE each; 12 at n_TOF (2 per bar end on two walls, 1 on the other two; Dylan's photos of 17 Jul 2026). Pierfrancesco: usable for the LNL run (18 Nov 2026). |
+| `walls` | SiPM walls, 20 EJ-212 bars each, + summing boards | 4 | INFN (bars bought by INFN Torino) | (ask) | partial | lent on request | Pierfrancesco / G. Gervino | 16 of 20 bars read per wall at n_TOF (ganged LEMO outputs, 4 bars each). Summing boards: INFN Milano 'SiPM gamma-flash recovery' Rev.01, 12 bar-end inputs, 3 group outputs (OUT1-3), a bias-input LEMO (70 V max; not an output) and a TTL ENABLE each (open or high = on), +12 V supply, no ±6 V (MX17_Documentation/sipm_wall/summing_board/README.md, 15 Dec 2026); 12 at n_TOF (2 per bar end on two walls, 1 on the other two; Dylan's photos of 17 Jul 2026). Pierfrancesco: usable for the LNL run (18 Nov 2026). |
 | `bars_spare` | EJ-212 spare bars 3 × 26 × 500 mm | 8 | INFN Torino | (ask) | good | lent on request | G. Gervino | TNE 00412/2025: 88 bought = 80 + 8 spares. |
 | `plast_small` | Plastic scintillators 20 × 30 × 2 cm | 8 | (ask) lender | (ask) | good | lent on request | Pierfrancesco | Two per arm at n_TOF. Available again for LNL (Pierfrancesco). |
 | `pmt_small` | PMTs for the small plastics | 8 | (ask) lender | back with the lender | good | returned, ask again | Pierfrancesco | Went back after n_TOF; must be found again. |
@@ -57,7 +57,7 @@ What exists, who owns it, where it is and whether a run may take it. Edit `inven
 
 | id | item | qty | owner | where | condition | availability | contact | note |
 |---|---|---|---|---|---|---|---|---|
-| `lv_dream` | Delta Elektronika SM3545-D LV supply, 0–35 V / 45 A (DREAM FEUs + TCM) | 1 | CERN electronics pool | CERN pool | good | returned, ask again | CERN pool | The low-voltage supply that powered DREAM at n_TOF (Dylan, 25 Nov 2026): CEP-01270008, rented 25 Mar–13 Aug 2026 (CERN epool). To rent again and take to LNL with the NIM modules. Catalogue CEP-0127: 24.88 CHF/month, 3 in stock (epool, 25 Nov 2026). Not the Wiener PL512 assumed before. |
+| `lv_dream` | Delta Elektronika SM 15-100 LV supply, 0–15 V / 100 A (DREAM FEUs + TCM) | 1 | ours (Dylan, 15 Dec 2026); a 'FALSTAFF' label on top | with Dylan | good | ours to take | Dylan | Found by Dylan and tested on 15 Dec 2026: output on and working. Same SM1500 family as the n_TOF supply, same CV ripple (2 mV rms vs 1.8 mV), finer setting at 5.4 V. Needs a wire link in the 2-pin interlock CON A (the plug was missing; fit a 3.81 mm plug with a bridge), and its keylock was on (hold DISPLAY SETTINGS + DISPLAY LIMITS 3 s). Replaces the rental of the n_TOF supply: a Delta SM3545-D, CERN pool CEP-01270008, rented 25 Mar–13 Aug 2026 and run at 5.4 V (catalogue CEP-0127, 24.88 CHF/month). Not the Wiener PL512 assumed before 25 Nov. |
 | `hv_ntof` | CAEN HV mainframe (MM, PMTs) | 1 | (ask) CERN / n_TOF | CERN n_TOF | good | stays at its facility | n_TOF | Driven by our caen_hv_py at n_TOF. |
 
 ## Target

@@ -42,7 +42,7 @@ The DAQ that reads it is in `../daq_trigger/SIPM_READOUT.md`.
 - **Update 2026-10-30, from the wall documentation** (`../daq_trigger/SIPM_READOUT.md` §1;
   `~/PycharmProjects/MX17_Documentation/sipm_wall/`):
   - every SiPM channel leaves the wall on its own micro-coax; at n_TOF, external boards summed them into the ganged
-    LEMO outputs (Dylan). So 160 channels means a custom micro-coax board plus a FERS board per wall, not a rebuild;
+    LEMO outputs (Dylan; schematic and explanation of the board: `MX17_Documentation/sipm_wall/summing_board/README.md`, 15 Dec 2026). So 160 channels means a custom micro-coax board plus a FERS board per wall, not a rebuild;
   - INFN has used FERS with a per-bar top·bottom trigger (AND2_OR32) on these SiPMs on the bench;
   - per bar end now costs about the same as the ganged path.
 
