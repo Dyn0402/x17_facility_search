@@ -108,11 +108,13 @@ ASSETS = [
          owner="CERN n_TOF", where="CERN n_TOF", cond="good", avail="lend", contact="n_TOF", budget="splitters",
          note="Dylan's estimate (25 Nov 2026). Lent with the cables, to be returned."),
     # --- Power
-    dict(id="lv_dream", name="Delta Elektronika SM3545-D LV supply, 0–35 V / 45 A (DREAM FEUs + TCM)", qty="1", cat="power",
-         owner="CERN electronics pool", where="CERN pool", cond="good", avail="returned", contact="CERN pool", budget="lvfeu",
-         note="The low-voltage supply that powered DREAM at n_TOF (Dylan, 25 Nov 2026): CEP-01270008, rented 25 Mar–13 Aug 2026 "
-              "(CERN epool). To rent again and take to LNL with the NIM modules. Catalogue CEP-0127: 24.88 CHF/month, 3 in stock "
-              "(epool, 25 Nov 2026). Not the Wiener PL512 assumed before."),
+    dict(id="lv_dream", name="Delta Elektronika SM 15-100 LV supply, 0–15 V / 100 A (DREAM FEUs + TCM)", qty="1", cat="power",
+         owner="ours (Dylan, 15 Dec 2026); a 'FALSTAFF' label on top", where="with Dylan", cond="good", avail="ours", contact="Dylan", budget="lvfeu",
+         note="Found by Dylan and tested on 15 Dec 2026: output on and working. Same SM1500 family as the n_TOF supply, same CV ripple "
+              "(2 mV rms vs 1.8 mV), finer setting at 5.4 V. Needs a wire link in the 2-pin interlock CON A (the plug was missing; "
+              "fit a 3.81 mm plug with a bridge), and its keylock was on (hold DISPLAY SETTINGS + DISPLAY LIMITS 3 s). "
+              "Replaces the rental of the n_TOF supply: a Delta SM3545-D, CERN pool CEP-01270008, rented 25 Mar–13 Aug 2026 "
+              "and run at 5.4 V (catalogue CEP-0127, 24.88 CHF/month). Not the Wiener PL512 assumed before 25 Nov."),
     dict(id="hv_ntof", name="CAEN HV mainframe (MM, PMTs)", qty="1", cat="power", owner="(ask) CERN / n_TOF", where="CERN n_TOF", cond="good",
          avail="stays", contact="n_TOF", budget="hvmm", note="Driven by our caen_hv_py at n_TOF."),
     # --- DAQ computing
