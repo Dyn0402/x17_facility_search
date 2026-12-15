@@ -896,7 +896,7 @@ n_TOF 4-bar groups: a DAQ/trigger plan, and a new directory to measure the physi
 **Next steps**
 0. LNL: ask the electronics pool for a V1742/V1730 to borrow for the ganged walls (path 1b).
 1. Ask INFN (Cisbani, D'Incecco, Mastinu): did the bar design change from 17.5 to 25 mm; were planes 2–4 rebuilt like plane 1;
-   SiPM model; their bench FERS (model, whose, loan); Sr-90 / thesis results; the external summing boards' schematic and the
+   SiPM model; their bench FERS (model, whose, loan); Sr-90 / thesis results; (the summing boards' schematic came 15 Dec 2026: MX17_Documentation/sipm_wall/summing_board/README.md) the
    micro-coax connector, for the custom board (SIPM_READOUT §1).
 2. CAEN: A5202/A5204 prices, AND2 on arbitrary pairs, T-OUT latency/jitter, DT5215 clock in → bench S1–S3 on INFN's FERS.
 3. `lnl/sim/lnl_geant.py`: add a "TOF only" level on the plastic time, redo `reach_geant.csv` (expect ×0.65 / ×0.78).
