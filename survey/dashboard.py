@@ -411,7 +411,7 @@ EXTRA['lnl_cn']['next'] = ('PROPOSAL (18 Nov): Pierfrancesco says ask for an X17
                            'liquid cells. Draft, plan and page in repo lnl_x17; submit by 9 Dec. ') + EXTRA['lnl_cn']['next'].split('TEST RUN (18 Nov)')[0] + \
                           'TEST RUN (18 Nov)' + EXTRA['lnl_cn']['next'].split('TEST RUN (18 Nov)', 1)[1]
 # 2026-12-16: the two LNL pages merged into one, lnl-run-plan.html (the old addresses are deleted)
-EXTRA['lnl_cn']['links'] = [('Run plan: two-arm test and Phase 2 (interactive)', 'lnl-run-plan.html')] + EXTRA['lnl_cn']['links']
+EXTRA['lnl_cn']['links'] = [('Run plan: Test Run and Physics Run (interactive)', 'lnl-run-plan.html')] + EXTRA['lnl_cn']['links']
 
 # 2026-11-19: the two-arm run simulated (lnl_x17 sim2arm).
 EXTRA['lnl_cn']['next'] = ('GEANT4 TWO ARMS (19 Nov): 5 d at 1.10 MeV, 11 um Li: expected 90 % limit 0.9-1.2 x R(ATOMKI) with liquid cells, '
