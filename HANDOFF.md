@@ -825,7 +825,7 @@ Valid 30 days from 2 Nov (until about 2 Dec).
    (after `daq_plan.py`), redeploy both. Then ask the technical questions (PLAN §12 CAEN 2–5, SIPM_READOUT §8).
 2. Gas: SIAD/Sapio quote for Ar/iC₄H₁₀ 95/5 in Italy (avoids ADR shipping from CERN); n_TOF flow rate sets the bottle count.
 3. Plates: an 80 × 80 × 2 cm EJ-200 was ≈ 6k CHF; check Pierfrancesco's ~€2k per 5 cm plate (Scionix quote in writing).
-4. CERN (on hold, Dylan): M1 cards (€40k on ~€2k each) and the FEU cable part number (€25.6k placeholder).
+4. CERN: M1 cards (€40k on ~€2k each, a guess): price asked on 2026-12-16, see the lnl_x17 HANDOFF. On hold (Dylan): the FEU cable part number (€25.6k placeholder).
 
 **Gotchas**
 - `daq_trigger/*.py` import budget constants (NIM_CRATE etc.); run them with `~/PycharmProjects/nTof_x17/.venv/bin/python` (system
