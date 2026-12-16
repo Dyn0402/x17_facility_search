@@ -87,7 +87,7 @@ like, and how far would we get before any Geant4?
   contact; co-proponents Massimi, Mengoni, Gervino, Gustavino, Cosentino.
 - **The plan, the PAC proposal draft and the planning page now live in `~/PycharmProjects/lnl_x17`** (GitHub `Dyn0402/lnl_x17`):
   slot 1 = two opposite arms on AN2000 (441 keV calibration + 5 d at 1.10 MeV), slot 2 = the full experiment.
-  Page: `facilities/lnl-feasibility.html`. This directory stays the source of the physics, Geant4 and target numbers.
+  Page: `facilities/lnl-test-items.html` (one page since 16 Dec 2026; `lnl-feasibility.html` redirects to it). This directory stays the source of the physics, Geant4 and target numbers.
 - Scaling estimate (lnl_x17 `planning/two_arm_estimates.py`, ×2 on §19.3 here): expected 90 % limit in 5 d of 1.5–1.8 × R(ATOMKI)
   with walls + plastics, 0.8–0.9 × with two liquid cells. To replace with a two-arm re-reduction of L10–L13.
 
